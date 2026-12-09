@@ -1,0 +1,33 @@
+CONTRIBUTING.md
+  s_fd9d5699dc0287::t_5ae5658d7481ba 55-86
+README.md
+  s_fd9d5699dc0287::t_c7b43342b2ab0d 95-96
+README.zh.md
+  s_fd9d5699dc0287::t_ff5b539438c6a4 97-98
+dist/antigravity/grounded-copy/skills/grounded-copy/references/setup.md
+  s_fd9d5699dc0287::t_3ed062193fd6ac 62-64
+dist/codex/grounded-copy/skills/grounded-copy/references/setup.md
+  s_fd9d5699dc0287::t_e8657c043714b0 62-64
+dist/dsh/grounded-copy/skills/grounded-copy/references/setup.md
+  s_fd9d5699dc0287::t_dbaa2ad610de74 62-64
+dist/gemini/grounded-copy/skills/grounded-copy/references/setup.md
+  s_fd9d5699dc0287::t_2530d5b2b2d493 62-64
+skills/grounded-copy/references/setup.md
+  s_fd9d5699dc0287::t_7afcf8890ea72c 62-64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ba44712d48704f1b99480dde90b6f91dece6521e",
+  "prompts": {},
+  "sessions": {
+    "s_fd9d5699dc0287": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f566d183-d4e0-4238-9b6c-0e1879f1b717",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "hirowyh <310033246+hirowyh@users.noreply.github.com>"
+    }
+  }
+}
