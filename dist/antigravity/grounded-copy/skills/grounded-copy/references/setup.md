@@ -59,7 +59,9 @@ DeepSeek Harness (dsh) installs the plugin from GitHub with one command:
 dsh plugin --profile <profile> add github:HiroHyun/grounded-copy
 ```
 
-Use the profile you start dsh with, such as `web` or `tui`, then restart dsh. Without a `dsh` command on your PATH, run `npx @deepseek-ai/dsh` in its place. To install from a clone, add `./dist/dsh/grounded-copy` from the clone's root in place of the GitHub name.
+Use the profile you start dsh with, such as `desktop`, `web`, or `tui`, then restart dsh. Without a `dsh` command on your PATH, run `npx @deepseek-ai/dsh` in its place. To install from a clone, add `./dist/dsh/grounded-copy` from the clone's root in place of the GitHub name.
+
+The dsh desktop app installs the same package from npm as [`dsh-grounded-copy`](https://www.npmjs.com/package/dsh-grounded-copy). Check the version it holds with `npm view dsh-grounded-copy version`.
 
 The package puts the writing rules into the agent's instructions for every reply, adds the grounded-copy skill, and adds the `/grounded` command. dsh has no check on saved files yet.
 

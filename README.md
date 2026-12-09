@@ -92,6 +92,8 @@ irm https://raw.githubusercontent.com/HiroHyun/grounded-copy/main/install.ps1 | 
 | DeepSeek Harness (dsh) | `dsh plugin --profile <profile> add github:HiroHyun/grounded-copy` |
 | Agents supported by the Skills CLI | `npx skills add HiroHyun/grounded-copy --skill grounded-copy --yes` |
 
+The dsh desktop app installs the npm package [`dsh-grounded-copy`](https://www.npmjs.com/package/dsh-grounded-copy). The dsh command above installs the release on GitHub into any profile, `desktop` included.
+
 </details>
 
 > [!TIP]
