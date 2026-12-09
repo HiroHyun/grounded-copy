@@ -55,6 +55,7 @@ Review the whole passage, in every language, for:
 - a word or judgment repeated close by
 - a shift in register
 - a closing recap or upbeat sign-off
+- a passive that hides who acted
 
 `references/patterns.md` has examples under Paragraph review and Chinese paragraph review.
 
