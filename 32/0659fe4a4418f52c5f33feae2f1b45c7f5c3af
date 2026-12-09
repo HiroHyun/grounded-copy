@@ -1,0 +1,47 @@
+dist/antigravity/grounded-copy/hooks/_policy.py
+  s_fd9d5699dc0287::t_38f3e29583cbc9 91,95-96,104-105
+dist/antigravity/grounded-copy/skills/grounded-copy/SKILL.md
+  s_fd9d5699dc0287::t_b5477469b5d90e 12,14-15,18,20,25-27,31,35,49
+dist/antigravity/grounded-copy/skills/grounded-copy/references/setup.md
+  s_fd9d5699dc0287::t_df39a22be58859 123-124
+dist/codex/grounded-copy/hooks/_policy.py
+  s_fd9d5699dc0287::t_99ff07987468df 91,95-96,104-105
+dist/codex/grounded-copy/skills/grounded-copy/SKILL.md
+  s_fd9d5699dc0287::t_0b884675403719 12,14-15,18,20,25-27,31,35,49
+dist/codex/grounded-copy/skills/grounded-copy/references/setup.md
+  s_fd9d5699dc0287::t_80a5fa7382568f 123-124
+dist/dsh/grounded-copy/grounded.json
+  s_fd9d5699dc0287::t_df455954ca493e 3-4
+dist/dsh/grounded-copy/skills/grounded-copy/SKILL.md
+  s_fd9d5699dc0287::t_ff7d960bce2b7e 12,14-15,18,20,25-27,31,35,49
+dist/dsh/grounded-copy/skills/grounded-copy/references/setup.md
+  s_fd9d5699dc0287::t_6977e8f23a7e25 123-124
+dist/gemini/grounded-copy/hooks/_policy.py
+  s_fd9d5699dc0287::t_17b1419e7c8fa4 91,95-96,104-105
+dist/gemini/grounded-copy/skills/grounded-copy/SKILL.md
+  s_fd9d5699dc0287::t_572be9dccbb009 12,14-15,18,20,25-27,31,35,49
+dist/gemini/grounded-copy/skills/grounded-copy/references/setup.md
+  s_fd9d5699dc0287::t_8717defd4ffd36 123-124
+hooks/_policy.py
+  s_fd9d5699dc0287::t_c9967585451bad 91,95-96,104-105
+skills/grounded-copy/SKILL.md
+  s_fd9d5699dc0287::t_752d9e2d56d495 12,14-15,18,20,25-27,31,35,49
+skills/grounded-copy/references/setup.md
+  s_fd9d5699dc0287::t_eb0e4c26c90604 123-124
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "320659fe4a4418f52c5f33feae2f1b45c7f5c3af",
+  "prompts": {},
+  "sessions": {
+    "s_fd9d5699dc0287": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f566d183-d4e0-4238-9b6c-0e1879f1b717",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "hirowyh <310033246+hirowyh@users.noreply.github.com>"
+    }
+  }
+}
