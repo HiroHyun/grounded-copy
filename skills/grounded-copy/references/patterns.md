@@ -99,6 +99,10 @@ Two short statements side by side can read as an argument with the reasoning lef
 
 When the same sentence or the next one repeats a time, a degree, or a judgment and adds nothing, say it once. Keep a repeated term where the reader needs it to follow the reference. A near-synonym with another meaning is no repair.
 
+### Endings
+
+Stop when the reader has what they came for. A closing paragraph that restates the points above, a quotable last line, or a hopeful outlook gives the reader nothing to use, so cut it. A good last line gives the next step or returns to a concrete point from the text. In a chat reply, the answer itself can be the last line.
+
 ### Register
 
 Match the reader and the task: plain speech for an everyday explanation, formal wording for an application or a report. Keep the meaning when you smooth a shift. Archaic words and business jargon slow a reader too.
@@ -112,6 +116,8 @@ Match the reader and the task: plain speech for an everyday explanation, formal 
 | A project plan for a system that collects and displays device status. | "While the system runs, it will continuously collect device status and continuously display device status." | "While the system runs, it collects and displays device status." |
 | A bug report; no test covers the upload path, where the bug sits. | "All tests pass. The bug is still there." | "All tests pass because none of them covers the upload path, where the bug sits." |
 | A release note; the team grew this quarter, and nothing ties its size to page speed. | "The team doubled. Pages load faster." | "Pages load in 1.2 seconds, down from 2 seconds." |
+| A chat reply whose third tip for a slow laptop is its last one. | "Restart once a week. In short, a little regular care keeps your laptop running like new." | "Restart once a week." |
+| The last paragraph of a database migration guide. | "With these steps in place, your team is ready for whatever the future of your data brings." | "If a step fails, run `migrate --undo` and attach its log to an issue." |
 | A formal report on an alarm log search that helps staff trace faults. | "The system offers an alarm log search, so when stuff breaks you can dig around." | "The system offers an alarm log search so staff can trace faults." |
 
 Use the task to decide what belongs. Explicit requests for a complete inventory still require complete coverage.
@@ -288,6 +294,10 @@ Some listed phrases have ordinary uses and still report. Read the sentence in co
 
 同一句或相邻句中重复的时间范围、程度或判断，若无新增含义，合并表达。需要保持术语一致、明确指代或强调持续时间时，保留原词，不为避重换上含义不同的近义词。
 
+### 结尾
+
+读者拿到所需内容就收尾。重述前文要点、追求金句或空泛展望的结尾，读者用不上，删去。好的结尾给出下一步，或回到文中一个具体的点。聊天回复可以停在答案本身。
+
 ### 语体一致
 
 按读者和任务选择语体：日常解释用自然口语，申请材料和报告用正式表达。修改突兀的口语或书面套话时保持原意，“愿意付费”不能改成“已经盈利”。文言词和商业术语也会增加理解负担。
@@ -301,6 +311,7 @@ Some listed phrases have ordinary uses and still report. Read the sentence in co
 | 面向普通用户的更新说明：修复了上传中断后重复提交的问题，实现涉及分片编号、校验记录和重试队列。 | “这次更新修改了分片编号、校验记录、重试队列，解决了上传中断后重复提交的问题。” | “修复了上传中断后重复提交的问题。” |
 | 学习提醒：报名本周五截止；学员应按自己的时间选择课程。 | “真正需要留意的是本周五的报名截止时间。真正需要考虑的是自己的时间能否配合课程。” | “报名本周五截止，选课时请确认上课时间是否合适。” |
 | 缺陷报告：没有一项测试覆盖上传路径，缺陷正出在这条路径上。 | “测试全部通过。缺陷还在。” | “测试全部通过，因为没有一项测试覆盖出错的上传路径。” |
+| 聊天回复：已列出加快旧电脑的三条办法，第三条是最后一条。 | “每周重启一次。总之，只要用心维护，你的电脑也能焕然一新。” | “每周重启一次。” |
 | 编辑记录：两篇摘要都缺少实验条件。 | “对于第二篇摘要，情况也是这样的：它同样缺少实验条件。” | “第二篇摘要也缺少实验条件。” |
 | 项目计划：系统运行期间，设备状态的采集和显示均持续进行。 | “系统运行期间，将持续采集设备状态，并持续显示设备状态。” | “系统运行期间，将持续采集并显示设备状态。” |
 | 正式报告：系统提供告警记录查询，方便人员追溯故障。 | “系统提供告警记录查询，出了岔子就翻一翻。” | “系统提供告警记录查询，便于工作人员追溯故障。” |

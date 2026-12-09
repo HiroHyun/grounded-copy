@@ -54,6 +54,7 @@ Review the whole passage, in every language, for:
 - two claims side by side with the link unsaid
 - a word or judgment repeated close by
 - a shift in register
+- a closing recap or upbeat sign-off
 
 `references/patterns.md` has examples under Paragraph review and Chinese paragraph review.
 
