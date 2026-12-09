@@ -51,3 +51,5 @@ I think once the paint isn't wet, it is safe to touch.
 Prices run $10–$20 for basic, $30, or $45–$60 for premium.
 The journey takes seven hours.
 Unlock your phone before you board.
+The American Academy of Sleep Medicine recommends 10 to 13 hours of sleep for children aged 3 to 5.
+I stretch after a run, and my calves are less stiff the next day.

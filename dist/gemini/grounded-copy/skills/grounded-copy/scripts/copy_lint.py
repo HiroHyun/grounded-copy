@@ -410,6 +410,9 @@ GROUPS = (
      "A list between two dashes splits the sentence. Name one example, or "
      "put the list below.",
      ("dash-pair-list",)),
+    ("chat",
+     "The claim leans on an unnamed source. Name the source or cut the claim.",
+     ("vague-experts", "studies-show")),
     ("copy",
      "A slogan stands where a fact belongs. Say what the product does.",
      ("no-more-x", "never-again", "without-the-hassle", "zero-hassle",
@@ -428,9 +431,6 @@ GROUPS = (
     ("copy",
      "The word praises and tells nothing. Name the feature or the fact.",
      ("hype-word", "inflated-copula", "serves-as", "editorializing-ing")),
-    ("copy",
-     "The claim leans on an unnamed source. Name the source or cut the claim.",
-     ("vague-experts", "studies-show")),
 )
 PROFILES = ("chat", "copy")
 _CHAT_RULES = frozenset(

@@ -121,6 +121,20 @@ class ProfileTests(unittest.TestCase):
         self.assertEqual(
             run_linter(CORPUS, options=("--profile", "bogus")).returncode, 2)
 
+    def test_chat_names_an_unnamed_source(self):
+        """An appeal to unnamed studies or experts reports in everyday text."""
+        scan = linter().scan_text
+        cases = (
+            ("Research suggests kids need more sleep.", ["studies-show"]),
+            ("Experts say you should stretch after a run.", ["vague-experts"]),
+            ("The American Academy of Sleep Medicine recommends 10 to 13 "
+             "hours of sleep for children aged 3 to 5.", []),
+        )
+        for text, expected in cases:
+            with self.subTest(text=text):
+                self.assertEqual(
+                    [rule for _, rule, _ in scan(text, "chat")], expected)
+
 
 class RewriteShorterTests(unittest.TestCase):
     """The operation is deletion, so an everyday rewrite is its draft cut down.
