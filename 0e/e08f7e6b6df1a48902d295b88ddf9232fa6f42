@@ -1,0 +1,39 @@
+dist/antigravity/grounded-copy/hooks/_policy.py
+  s_fd9d5699dc0287::t_3b542137b9beed 63-64,67-68,96,105
+dist/antigravity/grounded-copy/skills/grounded-copy/references/setup.md
+  s_fd9d5699dc0287::t_a13ac39ded1b1a 123-124
+dist/codex/grounded-copy/hooks/_policy.py
+  s_fd9d5699dc0287::t_eea9ca2adb5fe8 63-64,67-68,96,105
+dist/codex/grounded-copy/skills/grounded-copy/references/setup.md
+  s_fd9d5699dc0287::t_d8b34680d178c0 123-124
+dist/dsh/grounded-copy/skills/grounded-copy/references/setup.md
+  s_fd9d5699dc0287::t_bf36cc95eda997 123-124
+dist/gemini/grounded-copy/hooks/_policy.py
+  s_fd9d5699dc0287::t_cb3eeaca7665cf 63-64,67-68,96,105
+dist/gemini/grounded-copy/skills/grounded-copy/references/setup.md
+  s_fd9d5699dc0287::t_ad0227bb4b1cc0 123-124
+hooks/_policy.py
+  s_fd9d5699dc0287::t_1fe863a95afcf9 63-64,67-68,96,105
+skills/grounded-copy/references/setup.md
+  s_fd9d5699dc0287::t_52fe407e8b8654 123-124
+tests/test_codex_adapter.py
+  s_fd9d5699dc0287::t_53ca963636a936 330-331
+tests/test_hooks.py
+  s_fd9d5699dc0287::t_301ffd6a456f89 353-354,357,360
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0ee08f7e6b6df1a48902d295b88ddf9232fa6f42",
+  "prompts": {},
+  "sessions": {
+    "s_fd9d5699dc0287": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f566d183-d4e0-4238-9b6c-0e1879f1b717",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "hirowyh <310033246+hirowyh@users.noreply.github.com>"
+    }
+  }
+}
