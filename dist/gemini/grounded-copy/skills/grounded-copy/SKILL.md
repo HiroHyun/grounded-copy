@@ -51,10 +51,11 @@ Review the whole passage, in every language, for:
 - a list that restates one point
 - a sentence frame used again and again
 - a lead-in that delays the statement
+- two claims side by side with the link unsaid
 - a word or judgment repeated close by
 - a shift in register
 
-`references/patterns.md` has an example of each under Paragraph review, and Chinese paragraph review for Chinese.
+`references/patterns.md` has examples under Paragraph review and Chinese paragraph review.
 
 ## Marketing register
 

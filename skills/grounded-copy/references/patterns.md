@@ -75,7 +75,7 @@ A list between paired dashes separates the subject from its verb. Remove the lis
 
 Apply this review to English and other languages. Decide what the reader needs from the paragraph, then select the facts that serve that purpose. A fact can be accurate and still be unnecessary here. Omit incidental details and keep the resulting claim within what the source supports.
 
-The checker reports none of the five points below. Length and punctuation counts alone do not establish quality. Read first for what belongs, then for how the sentences read.
+The checker reports none of the points below. Length and punctuation counts alone do not establish quality. Read first for what belongs, then for how the sentences read.
 
 ### Dense lists
 
@@ -90,6 +90,10 @@ Adjacent sentences can form a catalog even when each sentence names only one ite
 ### Lead-ins
 
 A lead-in announces a statement and delays it. Start with the statement. When a sentence stops at a colon, check that what follows explains what came before. A colon is ordinary punctuation, and one sentence shape alone proves nothing.
+
+### Unstated links
+
+Two short statements side by side can read as an argument with the reasoning left out. Try "because", "although", or "so" between them. If one fits, write it in. If a link fits only by inventing a relation, the statements are unrelated: cut the one the reader does not need, or say what connects them.
 
 ### Close repetition
 
@@ -106,6 +110,8 @@ Match the reader and the task: plain speech for an everyday explanation, formal 
 | Explain how a team reviews blocked tasks. | "We read the status. We read the owner. We read the due date. We read the blocker note. We then ask the owner what is needed to unblock the task." | "We review blocked tasks and ask each owner what is needed to continue." |
 | An editing note on two abstracts that both lack the experimental conditions. | "As for the second abstract, the situation is the same: it also lacks the experimental conditions." | "The second abstract also lacks the experimental conditions." |
 | A project plan for a system that collects and displays device status. | "While the system runs, it will continuously collect device status and continuously display device status." | "While the system runs, it collects and displays device status." |
+| A bug report; no test covers the upload path, where the bug sits. | "All tests pass. The bug is still there." | "All tests pass because none of them covers the upload path, where the bug sits." |
+| A release note; the team grew this quarter, and nothing ties its size to page speed. | "The team doubled. Pages load faster." | "Pages load in 1.2 seconds, down from 2 seconds." |
 | A formal report on an alarm log search that helps staff trace faults. | "The system offers an alarm log search, so when stuff breaks you can dig around." | "The system offers an alarm log search so staff can trace faults." |
 
 Use the task to decide what belongs. Explicit requests for a complete inventory still require complete coverage.
@@ -258,7 +264,7 @@ Some listed phrases have ordinary uses and still report. Read the sentence in co
 
 先明确读者需要知道什么，再决定写哪些事实。无助于主旨的信息可以删去，包括正确的技术细节；保留下来的说法须有依据，关键限定不能省。用户明确要求完整清单或逐字引用时，按要求处理。
 
-检查脚本不检测以下五项。顿号数量只可辅助观察。审读时先看内容是否值得写，再看句式是否自然。
+检查脚本不检测以下各项。顿号数量只可辅助观察。审读时先看内容是否值得写，再看句式是否自然。
 
 ### 密集列举
 
@@ -273,6 +279,10 @@ Some listed phrases have ordinary uses and still report. Read the sentence in co
 ### 欧化表达
 
 按汉语习惯直接交代事情，检查主语、谓语和分句之间的衔接。引导句接冒号时，确认后文确实解释了前文；空泛的转接语删去或并入具体陈述。冒号是正常标点，单凭一种句式不能断定它是翻译腔。
+
+### 隐含关联
+
+两个短句并排，看起来像推理，其实省掉了两者的关系。试着在中间加上“因为”“虽然”或“所以”。加得进去，就把关系写明；不编造关系就加不进去，说明两句并无关联，删去读者不需要的一句，或交代二者的联系。
 
 ### 近距离冗余
 
@@ -290,6 +300,7 @@ Some listed phrases have ordinary uses and still report. Read the sentence in co
 |---|---|---|
 | 面向普通用户的更新说明：修复了上传中断后重复提交的问题，实现涉及分片编号、校验记录和重试队列。 | “这次更新修改了分片编号、校验记录、重试队列，解决了上传中断后重复提交的问题。” | “修复了上传中断后重复提交的问题。” |
 | 学习提醒：报名本周五截止；学员应按自己的时间选择课程。 | “真正需要留意的是本周五的报名截止时间。真正需要考虑的是自己的时间能否配合课程。” | “报名本周五截止，选课时请确认上课时间是否合适。” |
+| 缺陷报告：没有一项测试覆盖上传路径，缺陷正出在这条路径上。 | “测试全部通过。缺陷还在。” | “测试全部通过，因为没有一项测试覆盖出错的上传路径。” |
 | 编辑记录：两篇摘要都缺少实验条件。 | “对于第二篇摘要，情况也是这样的：它同样缺少实验条件。” | “第二篇摘要也缺少实验条件。” |
 | 项目计划：系统运行期间，设备状态的采集和显示均持续进行。 | “系统运行期间，将持续采集设备状态，并持续显示设备状态。” | “系统运行期间，将持续采集并显示设备状态。” |
 | 正式报告：系统提供告警记录查询，方便人员追溯故障。 | “系统提供告警记录查询，出了岔子就翻一翻。” | “系统提供告警记录查询，便于工作人员追溯故障。” |
