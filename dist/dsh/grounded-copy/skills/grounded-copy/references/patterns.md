@@ -71,6 +71,21 @@ A list between paired dashes separates the subject from its verb. Remove the lis
 | "Pointed at text that carries a contrast of its own — a translation, a quoted passage, a legal clause, a billing statement — the model can delete that contrast." | "The agent can remove a comparison when translating supplied text." |
 | "Acme covers every channel — email, live chat, phone, and the help centre — with one queue." | "Acme brings customer requests into one queue." |
 
+## Unnamed sources
+
+Name a source the reader can check, or say the claim is your own view.
+
+Triggers: "experts say", "critics say", "studies show", "research suggests", "studies have shown".
+
+| Draft | Rewrite |
+|---|---|
+| "Research shows young children need plenty of sleep." | "The American Academy of Sleep Medicine recommends 10 to 13 hours of sleep a day, naps included, for children aged 3 to 5." |
+| "Experts agree Acme leads the market." | "The 2025 market report by [source] gives Acme a 34% share of [segment]." |
+| "Studies show users prefer simple forms." | "In Acme's May 2026 survey of 1,200 users, 78% completed the three-field form." |
+| "Experts say you should stretch after a run." | "I stretch after a run, and my calves are less stiff the next day." |
+
+When no source is at hand, say the claim is yours and give your reason.
+
 ## Paragraph review
 
 Apply this review to English and other languages. Decide what the reader needs from the paragraph, then select the facts that serve that purpose. A fact can be accurate and still be unnecessary here. Omit incidental details and keep the resulting claim within what the source supports.
@@ -241,17 +256,6 @@ and "harness", "next-gen", "revolutionary".
 | "world-class inspection" | "120-point inspection with the report attached to every listing" |
 | "boasts a vibrant community" | "12,000 forum members, 300 posts a day" |
 | "a testament to our quality" | "winner of the 2025 Red Dot product award" |
-
-### Vague attribution
-
-Name a source that the reader can check.
-
-Triggers: "experts say", "critics say", "studies show", "studies have shown".
-
-| Draft | Rewrite |
-|---|---|
-| "Experts agree Acme leads the market." | "The 2025 market report by [source] gives Acme a 34% share of [segment]." |
-| "Studies show users prefer simple forms." | "In Acme's May 2026 survey of 1,200 users, 78% completed the three-field form." |
 
 A trailing phrase can add praise too: ", highlighting our commitment to quality" or ", underscoring its value". Remove it and state the supported fact.
 

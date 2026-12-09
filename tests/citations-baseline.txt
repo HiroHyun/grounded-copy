@@ -131,7 +131,9 @@ skills/grounded-copy/references/patterns.md	rhetorical-reveal	The best part?
 skills/grounded-copy/references/patterns.md	rhetorical-reveal	The result?
 skills/grounded-copy/references/patterns.md	say-goodbye-hello	Say goodbye
 skills/grounded-copy/references/patterns.md	say-goodbye-hello	say goodbye
+skills/grounded-copy/references/patterns.md	studies-show	Research shows
 skills/grounded-copy/references/patterns.md	studies-show	Studies show
+skills/grounded-copy/references/patterns.md	studies-show	research suggests
 skills/grounded-copy/references/patterns.md	studies-show	studies have shown
 skills/grounded-copy/references/patterns.md	studies-show	studies show
 skills/grounded-copy/references/patterns.md	think-again	Think again
@@ -139,6 +141,7 @@ skills/grounded-copy/references/patterns.md	unlike-others	Unlike traditional
 skills/grounded-copy/references/patterns.md	unlike-others	compared to other tools
 skills/grounded-copy/references/patterns.md	unlike-others	unlike traditional
 skills/grounded-copy/references/patterns.md	vague-experts	Experts agree
+skills/grounded-copy/references/patterns.md	vague-experts	Experts say
 skills/grounded-copy/references/patterns.md	vague-experts	critics say
 skills/grounded-copy/references/patterns.md	vague-experts	experts say
 skills/grounded-copy/references/patterns.md	where-x-meets-y	Where quality meets affordability
