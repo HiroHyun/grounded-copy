@@ -1,0 +1,39 @@
+dist/antigravity/grounded-copy/skills/grounded-copy/SKILL.md
+  s_fd9d5699dc0287::t_95fbb5e74308b7 59
+dist/antigravity/grounded-copy/skills/grounded-copy/references/patterns.md
+  s_fd9d5699dc0287::t_7872a4e69e58b2 102-105,127-128,309-312,334
+dist/codex/grounded-copy/skills/grounded-copy/SKILL.md
+  s_fd9d5699dc0287::t_b8f813b1d22a9d 59
+dist/codex/grounded-copy/skills/grounded-copy/references/patterns.md
+  s_fd9d5699dc0287::t_f031bc4793595f 102-105,127-128,309-312,334
+dist/dsh/grounded-copy/grounded.json
+  s_fd9d5699dc0287::t_5fa1f07d640e90 3-4
+dist/dsh/grounded-copy/skills/grounded-copy/SKILL.md
+  s_fd9d5699dc0287::t_c71628b94575fc 59
+dist/dsh/grounded-copy/skills/grounded-copy/references/patterns.md
+  s_fd9d5699dc0287::t_416a2035d798f2 102-105,127-128,309-312,334
+dist/gemini/grounded-copy/skills/grounded-copy/SKILL.md
+  s_fd9d5699dc0287::t_c55068a4c64b13 59
+dist/gemini/grounded-copy/skills/grounded-copy/references/patterns.md
+  s_fd9d5699dc0287::t_9284aafd4f48b7 102-105,127-128,309-312,334
+skills/grounded-copy/SKILL.md
+  s_fd9d5699dc0287::t_ed0b7ffc4aacc7 59
+skills/grounded-copy/references/patterns.md
+  s_fd9d5699dc0287::t_f79f0ddf45bcee 102-105,127-128,309-312,334
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4caf00693dde29d7145758b63e7e8162ec85b99e",
+  "prompts": {},
+  "sessions": {
+    "s_fd9d5699dc0287": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f566d183-d4e0-4238-9b6c-0e1879f1b717",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "hirowyh <310033246+hirowyh@users.noreply.github.com>"
+    }
+  }
+}
