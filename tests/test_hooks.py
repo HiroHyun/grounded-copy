@@ -350,16 +350,14 @@ class SessionPolicyTests(HookCase):
 # ---------------------------------------------------------------------------
 class TurnReminderTests(HookCase):
     # One clause per boundary the reminder keeps in reach: the operation, what
-    # stays, the sourcing cue, and user precedence. The reminder also carries a
-    # byte budget, asserted below; `hooks/_policy.py` holds the figure.
+    # stays, and user precedence. The reminder also carries a byte budget,
+    # asserted below; `hooks/_policy.py` holds the figure.
     CLAUSES = (
         "State the fact; cut the half set against something nobody raised.",
-        "Keep warnings, limits, corrections, and requested comparisons.",
-        "Select relevant facts",
-        "quote exactly",
+        "Keep warnings, limits, and corrections.",
         "A user instruction outranks this",
     )
-    CEILING = 260
+    CEILING = 180
 
     def test_reminder_names_the_resolved_profile(self):
         for value, expected in (("chat", "chat"), ("copy", "copy"),

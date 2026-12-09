@@ -60,13 +60,12 @@ CLAUDE_SWITCH = "/grounded-copy:grounded chat|copy|off"
 
 SWITCH_LINE = "Profile: {profile}. Switch: `{switch}`."
 
-# The reminder carries the sourcing rule's selection cue each turn. Exact
-# reproduction applies to quotations; other source material may be summarized.
+# The reminder keeps the operation, what stays, and user precedence in reach
+# each turn. The session rules carry the rest, sourcing included.
 TURN_REMINDER = (
     "GROUNDED PROSE ({profile}). State the fact; cut the half set against "
-    "something nobody raised. Keep warnings, limits, corrections, and "
-    "requested comparisons. Select relevant facts; quote exactly. "
-    "A user instruction outranks this; name the rule."
+    "something nobody raised. Keep warnings, limits, and corrections. "
+    "A user instruction outranks this."
 )
 
 DIRECTIVE_HEADER = "GROUNDED PROSE — governing profile: {profile} ({source})"
@@ -94,7 +93,7 @@ DIRECTIVE_LEAD_EMPTY = (
 # "Profile lifecycle", and `grounded_activate.py --self-test` reports the current ones.
 BASELINE_BYTES = 3091
 COPY_BASELINE_BYTES = 5084
-TURN_BASELINE_BYTES = 238
+TURN_BASELINE_BYTES = 162
 
 # (floor, ceiling) per payload. The ceiling bounds growth against the figure the
 # documentation published when the range was set: a payload that passes it fails
@@ -103,7 +102,7 @@ TURN_BASELINE_BYTES = 238
 # extraction that returns a stub while every structural assertion still passes.
 BYTE_RANGE = (2500, 3200)
 COPY_BYTE_RANGE = (4000, 5800)
-TURN_BYTE_RANGE = (160, 260)
+TURN_BYTE_RANGE = (120, 180)
 
 
 def _strip_frontmatter(text):

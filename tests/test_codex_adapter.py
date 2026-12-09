@@ -327,8 +327,8 @@ class CodexAdapterTests(unittest.TestCase):
             block = payload["hookSpecificOutput"]
             self.assertEqual(block["hookEventName"], "UserPromptSubmit")
             self.assertIn("GROUNDED PROSE (chat)", block["additionalContext"])
-            self.assertIn("Select relevant facts", block["additionalContext"])
-            self.assertIn("quote exactly", block["additionalContext"])
+            self.assertIn("Keep warnings, limits, and corrections.",
+                          block["additionalContext"])
             self.assertEqual(self._hook(CODEX_TRACKER, ("--set", "off"), home=home).returncode, 0)
             self.assertEqual(self._hook(CODEX_TRACKER, home=home).stdout, "")
 
