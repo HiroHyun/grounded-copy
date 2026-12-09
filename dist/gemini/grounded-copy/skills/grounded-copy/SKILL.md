@@ -56,6 +56,7 @@ Review the whole passage, in every language, for:
 - a shift in register
 - a closing recap or upbeat sign-off
 - a passive that hides who acted
+- an importance word where the effect belongs
 
 `references/patterns.md` has examples under Paragraph review and Chinese paragraph review.
 

@@ -99,6 +99,10 @@ Two short statements side by side can read as an argument with the reasoning lef
 
 When the same sentence or the next one repeats a time, a degree, or a judgment and adds nothing, say it once. Keep a repeated term where the reader needs it to follow the reference. A near-synonym with another meaning is no repair.
 
+### Importance words
+
+Words such as "crucial", "key", "pivotal", and "critical", and figures such as "load-bearing" or "the backbone of", tell the reader that something matters and leave out what it does. Say what happens, and let the reader weigh it. A literal use stays: a load-bearing wall carries the floor above it.
+
 ### Who acted
 
 When a person or the agent did something, say who. "I deleted the cache folder" reports the action and who answers for it; "The cache folder was deleted" hides both. Write "you" when the reader is the one acting. Keep the passive when the actor is unknown or beside the point: "The bridge opened in 1932."
@@ -120,6 +124,8 @@ Match the reader and the task: plain speech for an everyday explanation, formal 
 | A project plan for a system that collects and displays device status. | "While the system runs, it will continuously collect device status and continuously display device status." | "While the system runs, it collects and displays device status." |
 | A bug report; no test covers the upload path, where the bug sits. | "All tests pass. The bug is still there." | "All tests pass because none of them covers the upload path, where the bug sits." |
 | A release note; the team grew this quarter, and nothing ties its size to page speed. | "The team doubled. Pages load faster." | "Pages load in 1.2 seconds, down from 2 seconds." |
+| An answer about backups for a production database. | "Regular backups are crucial for any production database." | "With a nightly backup, a disk failure costs you at most one day of data." |
+| A design note on a deploy pipeline. | "The config file is the backbone of the deploy pipeline." | "Every deploy step reads its target hosts from the config file." |
 | A chat reply after the agent removed files during a cleanup. | "The old build folders were deleted." | "I deleted the old build folders." |
 | A project update; the writer moved the launch because the payment tests failed. | "The launch got pushed to May." | "I moved the launch to May because the payment tests failed." |
 | A chat reply whose third tip for a slow laptop is its last one. | "Restart once a week. In short, a little regular care keeps your laptop running like new." | "Restart once a week." |
@@ -300,6 +306,10 @@ Some listed phrases have ordinary uses and still report. Read the sentence in co
 
 同一句或相邻句中重复的时间范围、程度或判断，若无新增含义，合并表达。需要保持术语一致、明确指代或强调持续时间时，保留原词，不为避重换上含义不同的近义词。
 
+### 重要性措辞
+
+“至关重要”“关键”“核心”“基石”这类词，只告诉读者某事很重要，作用一字未提。写出它带来的结果，让读者自己判断轻重。字面用法保留，如“承重墙”。
+
 ### 行为主体
 
 某人或智能体做了某件事，就写明是谁做的。“我删除了缓存文件夹”交代了动作和负责的人；“缓存文件夹已被删除”把两者都藏了起来。读者自己要做的事，用“你”。行为人不明或无关紧要时，保留被动说法，例如“这座桥于1932年通车”。
@@ -321,6 +331,7 @@ Some listed phrases have ordinary uses and still report. Read the sentence in co
 | 面向普通用户的更新说明：修复了上传中断后重复提交的问题，实现涉及分片编号、校验记录和重试队列。 | “这次更新修改了分片编号、校验记录、重试队列，解决了上传中断后重复提交的问题。” | “修复了上传中断后重复提交的问题。” |
 | 学习提醒：报名本周五截止；学员应按自己的时间选择课程。 | “真正需要留意的是本周五的报名截止时间。真正需要考虑的是自己的时间能否配合课程。” | “报名本周五截止，选课时请确认上课时间是否合适。” |
 | 缺陷报告：没有一项测试覆盖上传路径，缺陷正出在这条路径上。 | “测试全部通过。缺陷还在。” | “测试全部通过，因为没有一项测试覆盖出错的上传路径。” |
+| 回答生产数据库的备份问题。 | “定期备份对生产数据库至关重要。” | “每晚备份一次，磁盘故障时最多丢失一天的数据。” |
 | 聊天回复：智能体在清理时删除了几个文件夹。 | “旧的构建文件夹已被删除。” | “我删除了旧的构建文件夹。” |
 | 聊天回复：已列出加快旧电脑的三条办法，第三条是最后一条。 | “每周重启一次。总之，只要用心维护，你的电脑也能焕然一新。” | “每周重启一次。” |
 | 编辑记录：两篇摘要都缺少实验条件。 | “对于第二篇摘要，情况也是这样的：它同样缺少实验条件。” | “第二篇摘要也缺少实验条件。” |
