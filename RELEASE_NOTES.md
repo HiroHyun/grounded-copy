@@ -1,3 +1,17 @@
+# 1.0.0
+
+## English
+
+- Chat mode reports an unnamed source, such as "studies show" or "experts say". Name the source, or say the claim is your own view.
+- The paragraph review covers four more habits: two claims set side by side with the link unsaid, a closing recap or upbeat sign-off, a passive that hides who acted, and a word that says something matters in place of what it does. The pattern guide has examples in English and Chinese.
+- The chat rules loaded at session start drop from 4,112 to 3,091 bytes, and the reminder added to each prompt drops from 238 to 162 bytes. In a 20-question check with Claude Haiku, the shorter rules flagged as many answers as the longer ones.
+
+## 简体中文
+
+- chat 模式会报告来源不明的说法，例如 "studies show" 和 "experts say"。请写明来源，或说明这是你自己的看法。
+- 段落审读新增四项：两句并排却不写明关系、结尾重述要点或空泛展望、用被动句隐去行为人，以及只说某事重要而不写它起什么作用。模式指南提供了中英文示例。
+- 会话开始时加载的 chat 规则从 4,112 字节减少到 3,091 字节，每次提问附带的提醒从 238 字节减少到 162 字节。用 Claude Haiku 测试 20 个问题时，精简后的规则标出的回答数与原规则相同。
+
 # 0.7.9
 
 ## English
