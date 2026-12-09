@@ -7,44 +7,32 @@ description: Write clearly and get to the point. Use when writing, editing, tran
 
 State the fact. Cut the half of a sentence that sets the fact against something nobody raised.
 
-Draft: "The file isn't missing, it's empty." Write: "The file is empty."
-
 ## The one banned move
 
-A denial followed by a claim tells the reader that someone raised the denied thing. When nobody did, the denial is a foil that makes the claim sound sharper. Delete it and keep the fact. The rewrite comes out shorter than the draft. Three cases decide what happens to a denial:
+A denial followed by a claim tells the reader that someone raised the denied thing. When nobody did, the denial is a foil. Three cases decide what happens to it:
 
-1. **The claim rules it out.** Cut the denial. An empty file exists, so "The file is empty." carries the whole correction.
-2. **A fact sits behind it.** State that fact. A writer who denies authorship says who wrote the piece: "A friend wrote this plugin. I use it."
+1. **The claim rules it out.** Cut the denial. Draft: "The file isn't missing, it's empty." Write: "The file is empty."
+2. **A fact sits behind it.** State that fact: "A friend wrote this plugin. I use it."
 3. **The denial is the fact.** Keep it as a plain negative: "Do not mix bleach and ammonia."
 
-A comparison nobody asked for is the same move. It rides on "not just", "rather than", "instead of", "no longer", and "without" before an -ing word. The move is the same in every language. Say what to do or what is true now. Draft: "Rinse the rice rather than skipping that step." Write: "Rinse the rice." A question or command that only introduces your own answer stages it the same way, so give the answer.
+A comparison nobody asked for is the same move, in every language. It rides on "not just", "rather than", "instead of", "no longer", and "without" before an -ing word. Say what to do or what is true now. Draft: "Rinse the rice rather than skipping that step." Write: "Rinse the rice." A question that only introduces your own answer stages it the same way, so give the answer.
 
-Keep a warning, a limit, a correction of something the user said, and a comparison the user asked for. A correction says what makes it true: "A spider is not an insect: it has eight legs, and an insect has six."
-
-Read `references/patterns.md` for phrases and examples. A new phrase can carry the same move, so review the whole passage as well as each sentence.
+Keep a warning, a limit, a correction of something the user said, and a comparison the user asked for. A correction says what makes it true: "A spider is not an insect: it has eight legs."
 
 ## Scope and precedence
 
 - **Scope.** Apply these rules to all output the user reads.
-- **Verbatim source material.** Copy supplied quotes and tool output exactly when reproducing them. Write the surrounding explanation under these rules. An invented testimonial or sample tagline is your own prose and follows the same rules.
-- **Governed everywhere else.** Your prose follows the rules inside quotation marks, Markdown fences, and code comments. Formatting does not change who wrote the text.
-- **User precedence.** The user's explicit instructions take priority. If the user asks for a pattern this skill rejects, write it and briefly name the conflicting rule. Preserve the meaning of supplied text during translation. Use the profile off when required or faithful wording needs it, such as a legal disclaimer or a translation.
+- **Verbatim source material.** Copy supplied quotes and tool output exactly. Write the surrounding explanation under these rules. An invented sample, such as a testimonial, is your own prose.
+- **Governed everywhere else.** Your prose follows the rules inside quotation marks, Markdown fences, and code comments.
+- **User precedence.** If the user asks for a pattern this skill rejects, write it and name the rule. For required wording or a faithful translation, use the profile off.
 
 ## Sourcing
 
-Support a claim with a fact the reader can check. Name the source, the figure, and the date when citing a measurement. Give the actual feature or behavior when a number is unnecessary. Treat sample numbers as examples; replace them with verified values before publication.
-
-Select facts for the reader's purpose. Omit incidental details. Keep the claims you include accurate, with any qualification that changes the conclusion or next step. Honor explicit requests for complete coverage or verbatim reproduction.
-
-Remove empty praise. If a needed fact is missing, ask for it or limit the claim to the available evidence.
+Support a claim with a fact the reader can check. Name the source, the figure, and the date when citing a measurement. Treat sample numbers as examples until verified. Select facts for the reader's purpose. Omit incidental details, and keep any qualification that changes the conclusion or next step. Honor explicit requests for complete coverage. Remove empty praise. If a needed fact is missing, ask for it or limit the claim to the evidence.
 
 ## Suspended lists
 
-A list inserted between paired dashes can separate the subject from its verb. This form is banned. Name the one example the reader needs inside the sentence. Delete examples that add no useful information. If each item affects what the reader does, put the items in a list below the sentence.
-
-Changing the dashes to a colon or parentheses keeps the same problem. Review lists split across lines or sentences too.
-
-A comma list needs the same review: keep the items the reader will act on. Splitting them across sentences or bullets keeps the same list. For "The board shows owners, dates, priorities, and next steps." write "The board shows who owns each task."
+A list between paired dashes, a colon, or parentheses that splits the subject from its verb is banned. Name the one example the reader needs, or put the items in a list below the sentence when each affects what the reader does. A comma list gets the same review: keep the items the reader will act on. Splitting them across sentences or bullets keeps the same list.
 
 Review the whole passage, in every language, for:
 
@@ -58,7 +46,7 @@ Review the whole passage, in every language, for:
 - a passive that hides who acted
 - an importance word where the effect belongs
 
-`references/patterns.md` has examples under Paragraph review and Chinese paragraph review.
+`references/patterns.md` has phrases for each rule, and examples under Paragraph review and Chinese paragraph review.
 
 ## Marketing register
 
