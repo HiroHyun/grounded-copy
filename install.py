@@ -9,7 +9,7 @@ The shell launcher forwards trailing arguments to this installer:
 
 What it does: detect the Claude Code and Codex plugin CLIs, then drive each
 host's marketplace verbs. One universal Skills CLI step installs the portable
-skill for every agent that CLI supports. Updates and removal stay with those
+skill at user level for every agent that CLI supports. Updates and removal stay with those
 same tools, so this script owns no state and writes no file of its own.
 
 One exception, on request: `--always-on` adds a marked block to the user-level
@@ -215,13 +215,13 @@ def plan(options, found):
         if options.uninstall:
             steps.append((
                 "skills: remove the universal skill",
-                ["npx", "-y", "skills", "remove", SKILL, "--yes"],
+                ["npx", "-y", "skills", "remove", SKILL, "-g", "--yes"],
             ))
         else:
             steps.append((
                 "skills: %s the universal skill" % verb,
                 ["npx", "-y", "skills", "add", REPO,
-                 "--skill", SKILL, "--yes"],
+                 "--skill", SKILL, "-g", "--yes"],
             ))
             if options.always_on:
                 for host, _variable, directory, filename in INSTRUCTION_FILES:

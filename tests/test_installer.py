@@ -72,7 +72,7 @@ class PlanTests(unittest.TestCase):
             ["claude", "plugin", "install", "grounded-copy@hirohyun-plugins",
              "-s", "user"],
             ["npx", "-y", "skills", "add", install.REPO,
-             "--skill", install.SKILL, "--yes"],
+             "--skill", install.SKILL, "-g", "--yes"],
         ])
 
     def test_codex_takes_its_own_verbs(self):
@@ -81,7 +81,7 @@ class PlanTests(unittest.TestCase):
             ["codex", "plugin", "marketplace", "add", install.REPO],
             ["codex", "plugin", "add", "grounded-copy@hirohyun-plugins"],
             ["npx", "-y", "skills", "add", install.REPO,
-             "--skill", install.SKILL, "--yes"],
+             "--skill", install.SKILL, "-g", "--yes"],
         ])
 
     def test_default_adds_one_universal_skill_step_alongside_plugins(self):
@@ -91,7 +91,7 @@ class PlanTests(unittest.TestCase):
         skills = [argv for argv in commands_in(steps) if argv[0] == "npx"]
         self.assertEqual(skills, [[
             "npx", "-y", "skills", "add", install.REPO,
-            "--skill", install.SKILL, "--yes",
+            "--skill", install.SKILL, "-g", "--yes",
         ]])
         self.assertNotIn("-a", skills[0])
 
@@ -102,7 +102,7 @@ class PlanTests(unittest.TestCase):
         )
         self.assertEqual(commands_in(steps), [[
             "npx", "-y", "skills", "add", install.REPO,
-            "--skill", install.SKILL, "--yes",
+            "--skill", install.SKILL, "-g", "--yes",
         ]])
 
     def test_only_narrows_the_plan_to_one_target(self):
@@ -118,7 +118,7 @@ class PlanTests(unittest.TestCase):
         steps = install.plan(self.options(only=["skills"]), found)
         self.assertEqual(commands_in(steps), [[
             "npx", "-y", "skills", "add", install.REPO,
-            "--skill", install.SKILL, "--yes",
+            "--skill", install.SKILL, "-g", "--yes",
         ]])
 
     def test_a_missing_npx_drops_the_skills_steps_and_keeps_the_plugins(self):
@@ -136,7 +136,7 @@ class PlanTests(unittest.TestCase):
         self.assertEqual(commands_in(steps), [
             ["claude", "plugin", "uninstall", "grounded-copy@hirohyun-plugins", "-y"],
             ["codex", "plugin", "remove", "grounded-copy@hirohyun-plugins"],
-            ["npx", "-y", "skills", "remove", "grounded-copy", "--yes"],
+            ["npx", "-y", "skills", "remove", "grounded-copy", "-g", "--yes"],
         ])
 
     def test_every_removal_selector_names_its_marketplace(self):
@@ -196,7 +196,7 @@ class AlwaysOnTests(unittest.TestCase):
         write = [("claude: add the block", [install.WRITE_BLOCK, "claude"]),
                  ("codex: add the block", [install.WRITE_BLOCK, "codex"])]
         remove = [("skills: remove",
-                   ["npx", "-y", "skills", "remove", install.SKILL, "--yes"])]
+                   ["npx", "-y", "skills", "remove", install.SKILL, "-g", "--yes"])]
         with tempfile.TemporaryDirectory() as tmp:
             home = Path(tmp) / "claude"
             home.mkdir()
