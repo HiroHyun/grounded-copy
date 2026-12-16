@@ -1,6 +1,6 @@
 description = "Show or change the grounded-copy writing mode (chat, copy, or off)"
 prompt = """
-Match the user's argument (`{{args}}`) to `chat`, `copy`, or `off`. For an empty or unknown argument, run the status command. Limit the operation to the profile setting.
+Match the user's argument (`{{args}}`) to `chat`, `copy`, or `off`. For an empty or unknown argument, run the status command. Limit the operation to the profile setting. Tell the user the first line of the output, and follow the rest yourself.
 
 On Unix or Git Bash, run the selected command:
 
@@ -18,5 +18,5 @@ On Windows PowerShell, run the matching launcher:
 
 Use the selected command as written and keep user-supplied text out of the shell command. For an unknown argument, report the rejected value and the current profile while leaving the saved setting unchanged.
 
-A successful change prints the status and the instructions for the new profile. Apply those instructions from this turn forward.
+The mode is saved only when the first line starts with `grounded profile:` and names the mode the user chose. The lines after it are the instructions for that mode; apply them from this turn forward. No output means Python 3 was not found and nothing changed, so tell the user to install Python 3 and run the command again. Any other first line says why the mode was not saved.
 """

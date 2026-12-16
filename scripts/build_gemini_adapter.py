@@ -286,29 +286,22 @@ def main(argv):
 
     typed = typed_messages(event.get("transcript_path"))
     report, kept = _gate_core.split_kept(cl, text, found, typed)
-    kept_labels = [
-        "%s line %d [%s]" % (os.path.basename(path), lineno, name)
-        for lineno, name, _ in kept
-    ]
+    kept = _gate_core.kept_places(path, kept)
 
     if not report:
-        if kept_labels:
+        if kept:
             sys.stdout.write(json.dumps({
-                "systemMessage": (
-                    "grounded-copy kept %d sentence(s) you wrote: %s"
-                    % (len(kept_labels), ", ".join(kept_labels))
-                )
+                "systemMessage": _gate_core.user_note(kept),
             }) + "\n")
         else:
             sys.stdout.write("{}\n")
         return 0
 
-    lines = ["grounded-copy gate failed on %s" % path]
+    lines = ["grounded-copy flagged wording in %s" % path]
     lines += cl.report(path, report)
-    if kept_labels:
-        lines.append("%d sentence(s) the user wrote stay as written." % len(kept_labels))
-    lines.append("Rewrite each flagged sentence, then save again. "
-                 "Do not edit the linter.")
+    if kept:
+        lines.append(_gate_core.agent_note(kept))
+    lines.append(_gate_core.ADVICE)
     sys.stdout.write(json.dumps({
         "decision": "deny",
         "reason": "\n".join(lines),
@@ -327,7 +320,7 @@ if __name__ == "__main__":
 
 GROUNDED_TOML = r'''description = "Show or change the grounded-copy writing mode (chat, copy, or off)"
 prompt = """
-Match the user's argument (`{{args}}`) to `chat`, `copy`, or `off`. For an empty or unknown argument, run the status command. Limit the operation to the profile setting.
+Match the user's argument (`{{args}}`) to `chat`, `copy`, or `off`. For an empty or unknown argument, run the status command. Limit the operation to the profile setting. Tell the user the first line of the output, and follow the rest yourself.
 
 On Unix or Git Bash, run the selected command:
 
@@ -345,7 +338,7 @@ On Windows PowerShell, run the matching launcher:
 
 Use the selected command as written and keep user-supplied text out of the shell command. For an unknown argument, report the rejected value and the current profile while leaving the saved setting unchanged.
 
-A successful change prints the status and the instructions for the new profile. Apply those instructions from this turn forward.
+The mode is saved only when the first line starts with `grounded profile:` and names the mode the user chose. The lines after it are the instructions for that mode; apply them from this turn forward. No output means Python 3 was not found and nothing changed, so tell the user to install Python 3 and run the command again. Any other first line says why the mode was not saved.
 """
 '''
 
@@ -359,7 +352,7 @@ This extension gives Gemini CLI the grounded-copy writing rules at session start
 
 From a clone of the repository, install or link the extension directory:
 
-    gemini extensions install --path ./dist/gemini/grounded-copy
+    gemini extensions install ./dist/gemini/grounded-copy
 
 Or link it in place while tracking local updates:
 

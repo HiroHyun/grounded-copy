@@ -10,7 +10,7 @@ From a clone of the repository, install the bundle with the Antigravity CLI:
 
     agy plugin install ./dist/antigravity/grounded-copy
 
-Or copy `dist/antigravity/grounded-copy` into `~/.gemini/config/plugins/grounded-copy` (or `.agents/plugins/grounded-copy` inside a workspace).
+Or copy `dist/antigravity/grounded-copy` into `~/.gemini/config/plugins/grounded-copy`.
 
 ## Writing mode
 

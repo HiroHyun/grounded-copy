@@ -90,8 +90,9 @@ function statusLine(path) {
     const restore = profile === 'off' ? '; run /grounded chat to restore' : ''
     return `grounded profile: ${profile} (recorded at ${path})${restore}`
   }
-  const reason = source === 'absent' ? 'no preference' : 'unreadable preference'
-  return `grounded profile: ${profile} (default, ${reason} at ${path})`
+  return source === 'absent'
+    ? `grounded profile: ${profile} (the default; a mode you choose is saved at ${path})`
+    : `grounded profile: ${profile} (the default, because the setting at ${path} can't be used; choose a mode to set it again)`
 }
 
 // Save through a renamed temporary file, so a reader never sees part of one.
@@ -99,7 +100,7 @@ function statusLine(path) {
 function writePreference(profile, path) {
   try {
     if (lstatSync(path).isSymbolicLink()) {
-      return `grounded: ${path} is a symlink, which the plugin reads as unreadable. Remove it and run /grounded again.`
+      return `Your mode was not saved, because ${path} is a link. Delete the link, then choose the mode again.`
     }
   } catch {
     // No file yet: the first save creates it.
@@ -111,10 +112,10 @@ function writePreference(profile, path) {
     renameSync(temporary, path)
   } catch (error) {
     rmSync(temporary, { force: true })
-    return `grounded: write failed at ${path}: ${error.message}`
+    return `Your mode was not saved at ${path}: ${error.message}. Check that the folder is writable, then choose the mode again.`
   }
   const [stored, source] = resolvePreference(path)
-  return stored === profile ? '' : `grounded: wrote ${profile} at ${path}, read back ${stored} (${source})`
+  return stored === profile ? '' : `Your mode was not saved: ${profile} was written to ${path}, and ${stored} (${source}) was read back. Check that the folder is writable, then choose the mode again.`
 }
 
 function runCommand(rawInput) {
@@ -210,7 +211,7 @@ Run:
 
     dsh plugin --profile <profile> add github:HiroHyun/grounded-copy
 
-Use the profile you start dsh with, then restart dsh. From a clone of the repository, add `./dist/dsh/grounded-copy` in place of the GitHub name.
+Use the profile you start dsh with, such as `web`, then restart dsh. From a clone of the repository, add `./dist/dsh/grounded-copy` in place of the GitHub name. In the dsh desktop app, add the npm package `dsh-grounded-copy` on the Plugins page.
 
 ## Writing mode
 

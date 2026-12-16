@@ -382,7 +382,7 @@ class CodexAdapterTests(unittest.TestCase):
                 self.skipTest("symlink creation unavailable")
             failed = self._hook(CODEX_TRACKER, ("--set", "copy"), home=home)
             self.assertEqual(failed.returncode, 1)
-            self.assertIn("symlink", failed.stdout)
+            self.assertIn("is a link", failed.stdout)
             self.assertEqual(blocked.read_text(encoding="utf-8").strip(), "chat")
 
     def test_codex_manifest_hooks_profile_skill_and_generated_inventory(self):

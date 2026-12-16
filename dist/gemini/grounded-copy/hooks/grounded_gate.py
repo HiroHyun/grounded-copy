@@ -161,29 +161,22 @@ def main(argv):
 
     typed = typed_messages(event.get("transcript_path"))
     report, kept = _gate_core.split_kept(cl, text, found, typed)
-    kept_labels = [
-        "%s line %d [%s]" % (os.path.basename(path), lineno, name)
-        for lineno, name, _ in kept
-    ]
+    kept = _gate_core.kept_places(path, kept)
 
     if not report:
-        if kept_labels:
+        if kept:
             sys.stdout.write(json.dumps({
-                "systemMessage": (
-                    "grounded-copy kept %d sentence(s) you wrote: %s"
-                    % (len(kept_labels), ", ".join(kept_labels))
-                )
+                "systemMessage": _gate_core.user_note(kept),
             }) + "\n")
         else:
             sys.stdout.write("{}\n")
         return 0
 
-    lines = ["grounded-copy gate failed on %s" % path]
+    lines = ["grounded-copy flagged wording in %s" % path]
     lines += cl.report(path, report)
-    if kept_labels:
-        lines.append("%d sentence(s) the user wrote stay as written." % len(kept_labels))
-    lines.append("Rewrite each flagged sentence, then save again. "
-                 "Do not edit the linter.")
+    if kept:
+        lines.append(_gate_core.agent_note(kept))
+    lines.append(_gate_core.ADVICE)
     sys.stdout.write(json.dumps({
         "decision": "deny",
         "reason": "\n".join(lines),

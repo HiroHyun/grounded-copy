@@ -39,7 +39,7 @@ ARGUMENTS = {
 
 # The Claude command that restores an active profile. A copied entrypoint
 # passes its own host's verb instead.
-CLAUDE_RESTORE = "--set chat"
+CLAUDE_RESTORE = "/grounded-copy:grounded chat"
 
 # Why resolve_preference() returned the name it returned.
 RECORDED = "recorded"
@@ -104,7 +104,7 @@ def status_line(path=None, restore=None):
     """One line naming the profile, the reason, and the resolved path.
 
     ``restore`` is the host's command for returning to an active profile. The
-    Claude flag is the default; the Codex entrypoint passes its own verb.
+    Claude command is the default; the Codex entrypoint passes its own verb.
     """
     profile, source = resolve_preference(path)
     path = preference_path(path)
@@ -114,12 +114,10 @@ def status_line(path=None, restore=None):
             line += "; run %s to restore" % (restore or CLAUDE_RESTORE)
         return line
     if source == ABSENT:
-        return "grounded profile: %s (default, no preference at %s)" % (
-            profile, path
-        )
-    return "grounded profile: %s (default, unreadable preference at %s)" % (
-        profile, path
-    )
+        return ("grounded profile: %s (the default; a mode you choose is saved "
+                "at %s)" % (profile, path))
+    return ("grounded profile: %s (the default, because the setting at %s "
+            "can't be used; choose a mode to set it again)" % (profile, path))
 
 
 def write_preference(profile, path=None):
@@ -138,8 +136,8 @@ def write_preference(profile, path=None):
     path = preference_path(path)
     if os.path.islink(path):
         return False, (
-            "grounded: %s is a symlink, which resolve_preference() reads as "
-            "unreadable. Remove it and run --set again." % path
+            "Your mode was not saved, because %s is a link. Delete the link, "
+            "then choose the mode again." % path
         )
     try:
         os.makedirs(os.path.dirname(path), exist_ok=True)
@@ -158,12 +156,16 @@ def write_preference(profile, path=None):
             except OSError:
                 pass
     except Exception as exc:
-        return False, "grounded: write failed at %s: %s" % (path, exc)
+        return False, (
+            "Your mode was not saved at %s: %s. Check that the folder is "
+            "writable, then choose the mode again." % (path, exc)
+        )
 
     stored, source = _read_preference(path)
     if stored != profile:
         return False, (
-            "grounded: wrote %s at %s, read back %s (%s)"
-            % (profile, path, stored, source)
+            "Your mode was not saved: %s was written to %s, and %s (%s) was "
+            "read back. Check that the folder is writable, then choose the "
+            "mode again." % (profile, path, stored, source)
         )
     return True, ""

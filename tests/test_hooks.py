@@ -637,7 +637,7 @@ class SetAndStatusTests(HookCase):
 
         result = self.set_profile("chat")
         self.assertEqual(result.returncode, EXIT_PERSISTENCE, result.stdout)
-        self.assertIn("symlink", result.stdout)
+        self.assertIn("is a link", result.stdout)
         self.assertTrue(self.preference.is_symlink(), "the link was removed")
         self.assertEqual(target.read_text(encoding="utf-8").strip(), "copy")
 
@@ -645,7 +645,7 @@ class SetAndStatusTests(HookCase):
         self.block_data_dir()
         result = self.set_profile("copy")
         self.assertEqual(result.returncode, EXIT_PERSISTENCE, result.stdout)
-        self.assertIn("grounded:", result.stdout)
+        self.assertIn("Your mode was not saved", result.stdout)
         self.assertIn(str(self.config_dir), result.stdout)
 
     def test_an_empty_value_reports_status_and_exits_zero(self):
@@ -656,12 +656,12 @@ class SetAndStatusTests(HookCase):
 
     def test_status_names_the_source_for_each_state(self):
         cases = (
-            (None, "chat", "no preference at"),
+            (None, "chat", "a mode you choose is saved at"),
             ("chat\n", "chat", "recorded at"),
             ("technical\n", "chat", "recorded at"),
             ("copy\n", "copy", "recorded at"),
             ("off\n", "off", "recorded at"),
-            ("bogus\n", "chat", "unreadable preference at"),
+            ("bogus\n", "chat", "choose a mode to set it again"),
         )
         for value, profile, source in cases:
             with self.subTest(preference=value):
@@ -678,7 +678,7 @@ class SetAndStatusTests(HookCase):
 
     def test_status_names_the_restore_command_when_off(self):
         self.write_preference("off\n")
-        self.assertIn("--set chat", self.status().stdout)
+        self.assertIn("/grounded-copy:grounded chat", self.status().stdout)
 
 
 # ---------------------------------------------------------------------------
@@ -753,7 +753,8 @@ class GateHookTests(HookCase):
         self.assertEqual(mixed.returncode, 2)
         self.assertIn("notes.md:3: ", mixed.stderr)
         self.assertNotIn("notes.md:1: ", mixed.stderr)
-        self.assertIn("1 sentence(s) the user wrote stay", mixed.stderr)
+        self.assertIn("Keep 1 sentence the user wrote: notes.md line 1.",
+                      mixed.stderr)
 
         # An edit is checked on the lines it wrote. A flagged sentence that
         # was already in the file stays out of the report.

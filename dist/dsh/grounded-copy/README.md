@@ -10,7 +10,7 @@ Run:
 
     dsh plugin --profile <profile> add github:HiroHyun/grounded-copy
 
-Use the profile you start dsh with, then restart dsh. From a clone of the repository, add `./dist/dsh/grounded-copy` in place of the GitHub name.
+Use the profile you start dsh with, such as `web`, then restart dsh. From a clone of the repository, add `./dist/dsh/grounded-copy` in place of the GitHub name. In the dsh desktop app, add the npm package `dsh-grounded-copy` on the Plugins page.
 
 ## Writing mode
 

@@ -44,6 +44,12 @@ PREFERENCE_PATH = None
 EXIT_OK = 0
 EXIT_FINDINGS = 2
 
+# What the agent does after a report. Antigravity stops a save before it
+# happens, so its gate carries another ending.
+ADVICE = ("Rewrite the flagged sentences you composed, then save again. Leave "
+          "exact quotes and wording the user asked for, and tell the user you "
+          "kept them. Do not edit the checker.")
+
 # The checker's own sample files report by design.
 FIXTURES = "/skills/grounded-copy/tests/"
 # A pasted block arrives inside the typed prompt, wrapped in these tags.
@@ -302,13 +308,13 @@ def units(cl, message):
 
 
 def _sentences(cl, text, at, end):
-    """The sentences of `text` that the span [at, end) touches."""
+    """(start, sentence) for each sentence of `text` the span [at, end) touches."""
     bounds, start = [], 0
     for sep in cl.SENTENCE_SPLIT.finditer(text):
         bounds.append((start, sep.start()))
         start = sep.end()
     bounds.append((start, len(text)))
-    return [text[a:b] for a, b in bounds if a < end and at < b]
+    return [(a, text[a:b]) for a, b in bounds if a < end and at < b]
 
 
 def _places(text, snippet, low, high):
@@ -324,7 +330,8 @@ def touched(cl, lines, lineno, snippet):
     """Readings of the sentence a finding sits in, most context first.
 
     The paragraph joined across wraps, then the line alone, which is how a
-    list item reads. A snippet with no single place gives no reading.
+    list item reads. Each reading pairs a sentence with the line it starts on.
+    A snippet with no single place gives no reading.
     """
     readings = []
     for joined, offsets, _, _ in cl.iter_blocks(lines):
@@ -334,32 +341,64 @@ def touched(cl, lines, lineno, snippet):
             places = _places(joined, snippet, starts[0],
                              later[0] if later else len(joined) + 1)
             if len(places) == 1:
-                readings.append(_sentences(
-                    cl, joined, places[0], places[0] + len(snippet)))
+                readings.append([
+                    (cl._lineno_at(offsets, start), sentence)
+                    for start, sentence in _sentences(
+                        cl, joined, places[0], places[0] + len(snippet))])
             break
     line = cl.normalize(lines[lineno - 1])
     places = _places(line, snippet, 0, len(line) + 1)
     if len(places) == 1:
-        readings.append(_sentences(cl, line, places[0], places[0] + len(snippet)))
+        readings.append([
+            (lineno, sentence) for _, sentence in _sentences(
+                cl, line, places[0], places[0] + len(snippet))])
     return readings
 
 
 def split_kept(cl, text, found, typed):
-    """(findings to report, findings in sentences the user typed)."""
+    """(findings to report, the line of each sentence the user typed).
+
+    Two findings in one kept sentence count once.
+    """
     if not typed:
         return found, []
     known = set()
     for message in typed:
         known |= units(cl, message)
     lines = text.splitlines()
-    report, kept = [], []
+    report, kept = [], set()
     for finding in found:
         lineno, _, snippet = finding
-        user_wrote = any(
-            sentences and all(_fold(cl, s) in known for s in sentences)
-            for sentences in touched(cl, lines, lineno, snippet))
-        (kept if user_wrote else report).append(finding)
-    return report, kept
+        for sentences in touched(cl, lines, lineno, snippet):
+            folded = [(at, _fold(cl, sentence)) for at, sentence in sentences]
+            if folded and all(sentence in known for _, sentence in folded):
+                kept.update(folded)
+                break
+        else:
+            report.append(finding)
+    return report, sorted(at for at, _ in kept)
+
+
+def kept_places(path, kept):
+    """A label for each kept sentence: the file's name and the line."""
+    return ["%s line %d" % (os.path.basename(path), at) for at in kept]
+
+
+def _kept(places):
+    """'1 sentence' or '3 sentences', and where they are."""
+    return ("%d sentence%s" % (len(places), "" if len(places) == 1 else "s"),
+            ", ".join(places))
+
+
+def user_note(places):
+    """For the user, when a save holds kept sentences only."""
+    return ("grounded-copy kept %s you wrote: %s. There is nothing for you to "
+            "do." % _kept(places))
+
+
+def agent_note(places):
+    """For the agent, beside a report on its own sentences."""
+    return "Keep %s the user wrote: %s." % _kept(places)
 
 
 def main(argv):
@@ -391,24 +430,20 @@ def main(argv):
         if typed is None:
             typed = typed_messages(event.get("transcript_path"))
         report, mine = split_kept(cl, text, found, typed)
-        kept += ["%s line %d [%s]" % (os.path.basename(path), lineno, name)
-                 for lineno, name, _ in mine]
+        kept += kept_places(path, mine)
         if report:
-            lines.append("grounded-copy gate failed on %s" % path)
+            lines.append("grounded-copy flagged wording in %s" % path)
             lines += cl.report(path, report)
 
     if not lines:
         if kept:
             # Kept sentences only: the user hears about it, the agent does not.
-            sys.stdout.write(json.dumps({"systemMessage": (
-                "grounded-copy kept %d sentence(s) you wrote: %s"
-                % (len(kept), ", ".join(kept)))}))
+            sys.stdout.write(json.dumps({"systemMessage": user_note(kept)}))
         return EXIT_OK
 
     if kept:
-        lines.append("%d sentence(s) the user wrote stay as written." % len(kept))
-    lines.append("Rewrite each flagged sentence, then save again. "
-                 "Do not edit the linter.")
+        lines.append(agent_note(kept))
+    lines.append(ADVICE)
     sys.stderr.write("\n".join(lines) + "\n")
     return EXIT_FINDINGS
 

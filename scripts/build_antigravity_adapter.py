@@ -508,12 +508,14 @@ def main(argv):
     if not report:
         return _allow()
 
-    lines = ["grounded-copy gate blocked save to %s" % path]
+    lines = ["grounded-copy stopped the save and flagged wording in %s" % path]
     lines += cl.report(path, report)
     if kept:
-        lines.append("%d sentence(s) the user wrote stay as written." % len(kept))
-    lines.append("Rewrite each flagged sentence, then save again. "
-                 "Do not edit the linter.")
+        lines.append(_gate_core.agent_note(_gate_core.kept_places(path, kept)))
+    lines.append("Rewrite the flagged sentences you composed, then save again. "
+                 "To keep an exact quote or wording the user asked for, ask the "
+                 "user to paste that sentence into the chat, and the save goes "
+                 "through. Do not edit the checker.")
     sys.stdout.write(json.dumps({
         "decision": "deny",
         "reason": "\n".join(lines),
@@ -608,7 +610,7 @@ From a clone of the repository, install the bundle with the Antigravity CLI:
 
     agy plugin install ./dist/antigravity/grounded-copy
 
-Or copy `dist/antigravity/grounded-copy` into `~/.gemini/config/plugins/grounded-copy` (or `.agents/plugins/grounded-copy` inside a workspace).
+Or copy `dist/antigravity/grounded-copy` into `~/.gemini/config/plugins/grounded-copy`.
 
 ## Writing mode
 

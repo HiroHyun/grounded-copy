@@ -394,16 +394,18 @@ BLOCK_PATTERNS = [
 GROUPS = (
     ("chat",
      'A denial or a "just" sets up the claim. Cut that half and state the '
-     'fact. A correction or limit the reader needs goes in its own sentence, '
-     'joined to its reason with "because".',
+     'fact. A correction or limit the reader needs gives its reason after a '
+     'colon: "A spider is not an insect: it has eight legs."',
      ("not-just", "doesnt-just", "no-x-just-y", "more-than-just",
       "beyond-just", "far-from-just", "not-x-but-y", "not-x-its-y",
       "dash-not-contrast", "negated-copula-dash", "comma-not-appositive",
       "isnt-about", "its-about", "less-a-x-than", "do-verb-repeat",
       "zh-not-just", "zh-not-x-but-y")),
     ("chat",
-     "The sentence sets the fact against an alternative. State the fact "
-     "alone. An alternative the reader asked about goes in its own sentence.",
+     'The sentence sets the fact against an alternative. State the fact '
+     'alone. An alternative the reader asked about goes in its own sentence. '
+     'Turn a condition into a step: "Turn off the breaker before you open the '
+     'panel."',
      ("instead-of", "rather-than", "no-longer", "without-gerund",
       "as-opposed-to")),
     ("chat",
@@ -411,10 +413,12 @@ GROUPS = (
      "put the list below.",
      ("dash-pair-list",)),
     ("chat",
-     "The claim leans on an unnamed source. Name the source or cut the claim.",
+     "The claim leans on an unnamed source. Name the source, say it is your "
+     "own view, or cut the claim.",
      ("vague-experts", "studies-show")),
     ("copy",
-     "A slogan stands where a fact belongs. Say what the product does.",
+     "The phrase leaves the fact out. Say what the product does, or give the "
+     "exact figure.",
      ("no-more-x", "never-again", "without-the-hassle", "zero-hassle",
       "think-again", "say-goodbye-hello", "gone-are-the-days",
       "days-are-over", "in-todays-world", "in-an-era-of", "look-no-further",
@@ -422,14 +426,15 @@ GROUPS = (
       "not-your-average", "goes-beyond", "is-more-than-a", "unlike-others",
       "while-others", "fragment-reversal", "zh-slogan")),
     ("copy",
-     "The sentence opens with a hook. Open with the fact.",
+     'The opening puts off the subject or the fact. Start there: "Windows is '
+     'not supported."',
      ("opener-it-is-not", "opener-dont-just", "opener-we-are-not",
       "opener-stop", "opener-forget", "opener-imagine", "opener-picture-this",
       "opener-in-a-world", "opener-welcome-new-era", "opener-tired-sick-of",
       "opener-ever-wondered", "opener-what-if", "opener-at-company-we",
       "rhetorical-reveal", "worth-noting")),
     ("copy",
-     "The word praises and tells nothing. Name the feature or the fact.",
+     "The wording adds no fact. Name the feature, or say what it does.",
      ("hype-word", "inflated-copula", "serves-as", "editorializing-ing")),
 )
 PROFILES = ("chat", "copy")
@@ -745,9 +750,9 @@ def main(argv):
 
     print(f"\ncopy_lint: {findings} finding(s)")
     if findings:
-        print("FAIL — in each flagged sentence, state the fact and cut the "
-              "half set against it, then re-run. Do not edit this linter to "
-              "make copy pass.")
+        print("FAIL — rewrite the flagged sentences you composed, then run "
+              "this again. Leave exact quotes and wording the user asked for, "
+              "and tell the user you kept them. Do not edit this checker.")
         return 1
     print("PASS")
     return 0

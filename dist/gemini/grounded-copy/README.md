@@ -8,7 +8,7 @@ This extension gives Gemini CLI the grounded-copy writing rules at session start
 
 From a clone of the repository, install or link the extension directory:
 
-    gemini extensions install --path ./dist/gemini/grounded-copy
+    gemini extensions install ./dist/gemini/grounded-copy
 
 Or link it in place while tracking local updates:
 
