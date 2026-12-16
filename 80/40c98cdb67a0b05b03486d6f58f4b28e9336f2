@@ -1,0 +1,18 @@
+README.md
+  h_ae9fdf24a1fc9a 39-41,46,53,57-71,74,78,84-86,100,102-109,116-118,120,123,129,183-184,191,195-196
+README.zh.md
+  h_ae9fdf24a1fc9a 39-41,46,53,57-71,75,79,86-88,102-103,105-112,119-121,123,126,133,188-189,197,201-202
+tests/citations-baseline.txt
+  h_ae9fdf24a1fc9a 3,11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8040c98cdb67a0b05b03486d6f58f4b28e9336f2",
+  "prompts": {},
+  "humans": {
+    "h_ae9fdf24a1fc9a": {
+      "author": "hirowyh <310033246+hirowyh@users.noreply.github.com>"
+    }
+  }
+}
