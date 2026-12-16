@@ -1,0 +1,64 @@
+CONTRIBUTING.md
+  h_ae9fdf24a1fc9a 23
+dist/antigravity/grounded-copy/hooks/_policy.py
+  h_ae9fdf24a1fc9a 13,52,61,86-87,90,92,94-95
+dist/antigravity/grounded-copy/skills/grounded-copy/SKILL.md
+  h_ae9fdf24a1fc9a 12,15,18,25,27,35,37,39-47,49,59,61-64,66,75,84-85,88-89,98-99,105,111
+dist/antigravity/grounded-copy/skills/grounded-copy/references/patterns.md
+  h_ae9fdf24a1fc9a 5,9,25,44,66,71,82,85,87,133-152,158,250-256,277,340-350
+dist/antigravity/grounded-copy/skills/grounded-copy/references/setup.md
+  h_ae9fdf24a1fc9a 3,9,11-12,14-44,51-52,63,66-67,71,87,89,91-93,97,101,117-118,121,125,131,133,160,193-194,197-198,219,273,278,285-293
+dist/codex/grounded-copy/hooks/_policy.py
+  h_ae9fdf24a1fc9a 13,52,61,86-87,90,92,94-95
+dist/codex/grounded-copy/skills/grounded-copy/SKILL.md
+  h_ae9fdf24a1fc9a 12,15,18,25,27,35,37,39-47,49,59,61-64,66,75,84-85,88-89,98-99,105,111
+dist/codex/grounded-copy/skills/grounded-copy/references/patterns.md
+  h_ae9fdf24a1fc9a 5,9,25,44,66,71,82,85,87,133-152,158,250-256,277,340-350
+dist/codex/grounded-copy/skills/grounded-copy/references/setup.md
+  h_ae9fdf24a1fc9a 3,9,11-12,14-44,51-52,63,66-67,71,87,89,91-93,97,101,117-118,121,125,131,133,160,193-194,197-198,219,273,278,285-293
+dist/dsh/grounded-copy/grounded.json
+  h_ae9fdf24a1fc9a 3-4
+dist/dsh/grounded-copy/skills/grounded-copy/SKILL.md
+  h_ae9fdf24a1fc9a 12,15,18,25,27,35,37,39-47,49,59,61-64,66,75,84-85,88-89,98-99,105,111
+dist/dsh/grounded-copy/skills/grounded-copy/references/patterns.md
+  h_ae9fdf24a1fc9a 5,9,25,44,66,71,82,85,87,133-152,158,250-256,277,340-350
+dist/dsh/grounded-copy/skills/grounded-copy/references/setup.md
+  h_ae9fdf24a1fc9a 3,9,11-12,14-44,51-52,63,66-67,71,87,89,91-93,97,101,117-118,121,125,131,133,160,193-194,197-198,219,273,278,285-293
+dist/gemini/grounded-copy/hooks/_policy.py
+  h_ae9fdf24a1fc9a 13,52,61,86-87,90,92,94-95
+dist/gemini/grounded-copy/skills/grounded-copy/SKILL.md
+  h_ae9fdf24a1fc9a 12,15,18,25,27,35,37,39-47,49,59,61-64,66,75,84-85,88-89,98-99,105,111
+dist/gemini/grounded-copy/skills/grounded-copy/references/patterns.md
+  h_ae9fdf24a1fc9a 5,9,25,44,66,71,82,85,87,133-152,158,250-256,277,340-350
+dist/gemini/grounded-copy/skills/grounded-copy/references/setup.md
+  h_ae9fdf24a1fc9a 3,9,11-12,14-44,51-52,63,66-67,71,87,89,91-93,97,101,117-118,121,125,131,133,160,193-194,197-198,219,273,278,285-293
+hooks/_policy.py
+  h_ae9fdf24a1fc9a 13,52,61,86-87,90,92,94-95
+scripts/check_citations.py
+  h_ae9fdf24a1fc9a 34
+skills/grounded-copy/SKILL.md
+  h_ae9fdf24a1fc9a 12,15,18,25,27,35,37,39-47,49,59,61-64,66,75,84-85,88-89,98-99,105,111
+skills/grounded-copy/references/patterns.md
+  h_ae9fdf24a1fc9a 5,9,25,44,66,71,82,85,87,133-152,158,250-256,277,340-350
+skills/grounded-copy/references/setup.md
+  h_ae9fdf24a1fc9a 3,9,11-12,14-44,51-52,63,66-67,71,87,89,91-93,97,101,117-118,121,125,131,133,160,193-194,197-198,219,273,278,285-293
+tests/citations-baseline.txt
+  h_ae9fdf24a1fc9a 11,14,19-21,62,64-65,68,96,109,191
+tests/test_codex_adapter.py
+  h_ae9fdf24a1fc9a 367-368
+tests/test_hooks.py
+  h_ae9fdf24a1fc9a 58,245-246
+tests/test_launchers.py
+  h_ae9fdf24a1fc9a 373
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "89629a3e4800c8a97b9989da4d434b3bd6b47003",
+  "prompts": {},
+  "humans": {
+    "h_ae9fdf24a1fc9a": {
+      "author": "hirowyh <310033246+hirowyh@users.noreply.github.com>"
+    }
+  }
+}
