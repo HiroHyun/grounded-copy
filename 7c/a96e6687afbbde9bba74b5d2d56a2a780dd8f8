@@ -1,0 +1,35 @@
+.agents/plugins/marketplace.json
+  s_aa5a039bd0b6c3::t_65a9cf2bd29950 15
+.claude-plugin/marketplace.json
+  s_aa5a039bd0b6c3::t_efe7eaae8abf7e 13
+.claude-plugin/plugin.json
+  s_aa5a039bd0b6c3::t_74aefe6ffea2d8 4
+RELEASE_NOTES.md
+  s_aa5a039bd0b6c3::t_260747b7b79adb 1-20
+dist/antigravity/grounded-copy/plugin.json
+  s_aa5a039bd0b6c3::t_748c06c94cae6c 4
+dist/codex/grounded-copy/.codex-plugin/plugin.json
+  s_aa5a039bd0b6c3::t_341336054caee8 3
+dist/dsh/grounded-copy/package.json
+  s_aa5a039bd0b6c3::t_756de4c8334108 3
+dist/gemini/grounded-copy/gemini-extension.json
+  s_aa5a039bd0b6c3::t_3e4e9049ee00b6 3
+package.json
+  s_aa5a039bd0b6c3::t_cf3a463f9d99e2 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7ca96e6687afbbde9bba74b5d2d56a2a780dd8f8",
+  "prompts": {},
+  "sessions": {
+    "s_aa5a039bd0b6c3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "946e0812-57b5-4344-a4cd-a423038af9cd",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "hirowyh <310033246+hirowyh@users.noreply.github.com>"
+    }
+  }
+}
