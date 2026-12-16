@@ -1,0 +1,46 @@
+.agents/plugins/marketplace.json
+  h_ae9fdf24a1fc9a 5,14
+.claude-plugin/marketplace.json
+  h_ae9fdf24a1fc9a 7,12
+.claude-plugin/plugin.json
+  h_ae9fdf24a1fc9a 3
+dist/antigravity/grounded-copy/README.md
+  h_ae9fdf24a1fc9a 3
+dist/antigravity/grounded-copy/plugin.json
+  h_ae9fdf24a1fc9a 5
+dist/codex/grounded-copy/.codex-plugin/plugin.json
+  h_ae9fdf24a1fc9a 4,22
+dist/codex/grounded-copy/README.md
+  h_ae9fdf24a1fc9a 3
+dist/dsh/grounded-copy/README.md
+  h_ae9fdf24a1fc9a 3
+dist/dsh/grounded-copy/package.json
+  h_ae9fdf24a1fc9a 4
+dist/gemini/grounded-copy/README.md
+  h_ae9fdf24a1fc9a 3
+dist/gemini/grounded-copy/gemini-extension.json
+  h_ae9fdf24a1fc9a 4
+package.json
+  h_ae9fdf24a1fc9a 4
+scripts/build_antigravity_adapter.py
+  h_ae9fdf24a1fc9a 29,601
+scripts/build_codex_adapter.py
+  h_ae9fdf24a1fc9a 118,126,235
+scripts/build_dsh_adapter.py
+  h_ae9fdf24a1fc9a 171,203
+scripts/build_gemini_adapter.py
+  h_ae9fdf24a1fc9a 23,354
+tests/test_codex_adapter.py
+  h_ae9fdf24a1fc9a 70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9748315c61273b63feedcf6ded3ed035d9ed55ce",
+  "prompts": {},
+  "humans": {
+    "h_ae9fdf24a1fc9a": {
+      "author": "hirowyh <310033246+hirowyh@users.noreply.github.com>"
+    }
+  }
+}
