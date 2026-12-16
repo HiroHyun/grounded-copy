@@ -1,3 +1,23 @@
+# 1.0.1
+
+## English
+
+- When the file check flags an exact quote or wording you asked for, the agent can keep it, and it tells you which sentences it kept.
+- When a safety condition is flagged, the agent is told how to keep it, such as "Turn off the breaker before you open the panel."
+- The installer adds the skill to your user account, so it works in every project. Earlier versions added it to the folder you ran the command in. The setup guide says how to remove that copy.
+- The install command for Gemini CLI works with Gemini CLI 0.73.0.
+- When your writing mode could not be saved, the agent says so and tells you what to do.
+- The README shows the test results in a table and lists the install steps for each agent. The setup guide puts troubleshooting near the top and says how to remove the plugin from every agent.
+
+## 简体中文
+
+- 文件检查标出原文引用或你指定的措辞时，智能体可以保留这些句子，并告诉你保留了哪些。
+- 安全条件被标出时，检查会告诉智能体怎样保留它，例如 "Turn off the breaker before you open the panel."
+- 安装程序把技能装到你的用户账户，在每个项目里都能用。以前的版本会装到你运行命令时所在的文件夹，安装说明写明了如何删除那一份。
+- Gemini CLI 的安装命令可在 Gemini CLI 0.73.0 上使用。
+- 写作模式没有保存成功时，智能体会告诉你，并说明该怎么做。
+- README 用表格列出测试结果，并写明每个智能体的安装步骤。安装说明把故障排查移到靠前的位置，并写明如何从每个智能体中卸载插件。
+
 # 1.0.0
 
 ## English

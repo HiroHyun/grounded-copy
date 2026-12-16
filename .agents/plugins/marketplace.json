@@ -12,7 +12,7 @@
         "path": "./dist/codex/grounded-copy"
       },
       "description": "Your agent cuts the half of a sentence that sets the fact against something nobody said.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "license": "AGPL-3.0-only",
       "category": "productivity",
       "policy": {
