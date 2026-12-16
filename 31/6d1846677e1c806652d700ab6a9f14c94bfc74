@@ -1,0 +1,64 @@
+commands/grounded.md
+  h_ae9fdf24a1fc9a 7-9,43-50
+dist/antigravity/grounded-copy/README.md
+  h_ae9fdf24a1fc9a 13
+dist/antigravity/grounded-copy/hooks/_gate_core.py
+  h_ae9fdf24a1fc9a 47-52,311,317,333-334,344-347,352-354,359-362,369,372-401,433,435,441,445-446
+dist/antigravity/grounded-copy/hooks/_preference.py
+  h_ae9fdf24a1fc9a 42,107,117-120,139-140,159-162,167-169
+dist/antigravity/grounded-copy/hooks/grounded_gate.py
+  h_ae9fdf24a1fc9a 212,215-219
+dist/antigravity/grounded-copy/skills/grounded-copy/scripts/copy_lint.py
+  h_ae9fdf24a1fc9a 397-398,405-408,416-417,420-421,429-430,437,753-755
+dist/codex/grounded-copy/hooks/_preference.py
+  h_ae9fdf24a1fc9a 42,107,117-120,139-140,159-162,167-169
+dist/codex/grounded-copy/hooks/grounded_gate.py
+  h_ae9fdf24a1fc9a 53-58,317,323,339-340,350-353,358-360,365-368,375,378-407,439,441,447,451-452
+dist/codex/grounded-copy/skills/grounded-copy/scripts/copy_lint.py
+  h_ae9fdf24a1fc9a 397-398,405-408,416-417,420-421,429-430,437,753-755
+dist/dsh/grounded-copy/README.md
+  h_ae9fdf24a1fc9a 13
+dist/dsh/grounded-copy/index.js
+  h_ae9fdf24a1fc9a 65-67,75,87,90
+dist/dsh/grounded-copy/skills/grounded-copy/scripts/copy_lint.py
+  h_ae9fdf24a1fc9a 397-398,405-408,416-417,420-421,429-430,437,753-755
+dist/gemini/grounded-copy/README.md
+  h_ae9fdf24a1fc9a 11
+dist/gemini/grounded-copy/commands/grounded.toml
+  h_ae9fdf24a1fc9a 3,21
+dist/gemini/grounded-copy/hooks/_gate_core.py
+  h_ae9fdf24a1fc9a 47-52,311,317,333-334,344-347,352-354,359-362,369,372-401,433,435,441,445-446
+dist/gemini/grounded-copy/hooks/_preference.py
+  h_ae9fdf24a1fc9a 42,107,117-120,139-140,159-162,167-169
+dist/gemini/grounded-copy/hooks/grounded_gate.py
+  h_ae9fdf24a1fc9a 164,167,169,175,177-179
+dist/gemini/grounded-copy/skills/grounded-copy/scripts/copy_lint.py
+  h_ae9fdf24a1fc9a 397-398,405-408,416-417,420-421,429-430,437,753-755
+hooks/_preference.py
+  h_ae9fdf24a1fc9a 42,107,117-120,139-140,159-162,167-169
+hooks/grounded_gate.py
+  h_ae9fdf24a1fc9a 47-52,311,317,333-334,344-347,352-354,359-362,369,372-401,433,435,441,445-446
+scripts/build_antigravity_adapter.py
+  h_ae9fdf24a1fc9a 511,514-518,613
+scripts/build_dsh_adapter.py
+  h_ae9fdf24a1fc9a 93-95,103,115,118,214
+scripts/build_gemini_adapter.py
+  h_ae9fdf24a1fc9a 289,292,294,300,302-304,323,341,355
+skills/grounded-copy/scripts/copy_lint.py
+  h_ae9fdf24a1fc9a 397-398,405-408,416-417,420-421,429-430,437,753-755
+tests/test_codex_adapter.py
+  h_ae9fdf24a1fc9a 385
+tests/test_hooks.py
+  h_ae9fdf24a1fc9a 640,648,659,664,681,756-757
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "316d1846677e1c806652d700ab6a9f14c94bfc74",
+  "prompts": {},
+  "humans": {
+    "h_ae9fdf24a1fc9a": {
+      "author": "hirowyh <310033246+hirowyh@users.noreply.github.com>"
+    }
+  }
+}
