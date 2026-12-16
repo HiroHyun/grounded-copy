@@ -36,35 +36,54 @@
 
 # grounded-copy
 
-`grounded-copy` makes your agent state the fact and get to the point, in chat replies and in the documents it writes. A separate mode covers product pages and marketing copy.
+Your agent cuts the half of a sentence that sets the fact against something nobody said. "The file isn't missing, it's empty." becomes "The file is empty."
+
+`grounded-copy` works on chat replies and on the documents your agent writes. A separate mode covers product pages and marketing copy.
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/31ba417f-c204-4217-9ed7-5b0faa5e1cca">
-    <img src="https://github.com/user-attachments/assets/0dfe252d-d725-4343-a909-b6b2846f1f35" alt="Grounded Copy helps AI say clearly and get to the point: with the plugin, 14% of answers hold a phrase Grounded Copy targets, such as “rather than”, against 64% without the plugin and 20% for people on the same questions, drawn as a line across the bars; words and tokens per answer stay about the same, 276.3 words and 23,084 tokens with the plugin against 273.8 words and 22,871 tokens without it; the questions are 300 everyday questions from Stack Exchange, answered by gpt-6.1-sol in Codex, and people’s answers are replies posted there." width="880">
+    <img src="https://github.com/user-attachments/assets/0dfe252d-d725-4343-a909-b6b2846f1f35" alt="Bar chart: 14% of answers hold a phrase Grounded Copy targets with the plugin and 64% without it, and people’s answers sit at 20%." width="880">
   </picture>
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/26b41acc-313e-4621-853e-f81ec13a2027">
-    <img src="https://github.com/user-attachments/assets/c658b186-8642-4470-8d22-b5f9f6b20adb" alt="One pass or two, on 100 of the questions: with Grounded Copy, an answer takes 36% fewer tokens and 40% less time than writing it and then rewriting it with humanizer; the lowest figure in each row is marked, and in the rows for tokens, seconds and words every other figure says how much more it is; with no plugin, the agent writes the answer in one request, with 22,441 tokens (lowest), 47.3 seconds (10% more than the lowest) and 280.1 words (lowest) per answer, and 68% of answers hold a phrase Grounded Copy targets and 71% a long dash, a habit humanizer targets; with Grounded Copy, the rules load before the agent writes the answer in one request, with 23,501 tokens (5% more than the lowest), 42.9 seconds (lowest) and 283.8 words (1% more than the lowest), and 18% of answers hold a targeted phrase (lowest) and 37% a long dash; and writing then rewriting with humanizer, an open-source skill whose column counts both passes, takes two requests, with 36,957 tokens (65% more than the lowest), 71.7 seconds (67% more than the lowest) and 287.0 words (2% more than the lowest), and 45% of answers hold a targeted phrase and 1% a long dash (lowest)." width="880">
+    <img src="https://github.com/user-attachments/assets/c658b186-8642-4470-8d22-b5f9f6b20adb" alt="Table chart: an answer written with Grounded Copy takes 36% fewer tokens and 40% less time than one written and then rewritten with the humanizer skill." width="880">
   </picture>
 </p>
 
+| Per answer | No plugin | Grounded Copy | Write, then humanizer |
+|---|---:|---:|---:|
+| **All 300 questions** | | | |
+| Answers with a targeted phrase | 64% | 14% | |
+| Words | 273.8 | 276.3 | |
+| Tokens | 22,871 | 23,084 | |
+| **100 of the questions** | | | |
+| Answers with a targeted phrase | 68% | 18% | 45% |
+| Answers with a long dash | 71% | 37% | 1% |
+| Words | 280.1 | 283.8 | 287.0 |
+| Tokens | 22,441 | 23,501 | 36,957 |
+| Seconds | 47.3 | 42.9 | 71.7 |
+
+Measured in October 2026 with grounded-copy 0.7.0 and gpt-6.1-sol in Codex, on 300 questions from five Stack Exchange sites, with phrases counted by the plugin's own checker. A targeted phrase is one the plugin's rules cut, such as "rather than"; 20% of people's answers to the same questions hold one. Seconds are medians. Tokens are what Codex logged for the whole request, which holds far more than the answer. The [results page](https://hirohyun.github.io/groundedcopy/#results) has the full record to download.
+
 ## Try it
 
-The plugins for Claude Code, Codex, Antigravity, Gemini CLI, and dsh load the `chat` rules at the start of every session, with no instruction from you. Start a session and ask your question. In Codex, approve the plugin's hooks the first time the app asks.
+The plugins for Claude Code, Codex, Antigravity, Gemini CLI, and dsh load the rules for your saved mode in every session, with no instruction from you. The mode is `chat` until you change it. Start a session and ask your question. In Codex, approve the plugin's hooks the first time the app asks.
 
 With the skill alone, name it in your request, such as "Use grounded-copy to answer."
 
-In a chat app with no plugin support, paste the rules into its custom instructions. [Setup](skills/grounded-copy/references/setup.md#chat-apps) says which part to copy.
+In a chat app with no plugin support, paste the rules into its custom instructions. [Setup](skills/grounded-copy/references/setup.md#chat-apps) says which parts to copy.
 
 For product pages or marketing copy, switch to `copy` mode first.
 
 ## Install
 
-The installer needs Python 3 and Node.js with `npx`. It adds the plugin to Claude Code and Codex when it finds them, and installs the skill for other agents through the Skills CLI.
+For Antigravity, Gemini CLI, or dsh, go to [Install for one agent](#install-for-one-agent).
+
+For Claude Code and Codex, one command adds the plugin to each one it finds. It also installs the skill for your other agents through the Skills CLI. It needs Python 3, and the skill also needs Node.js with `npx`. The command starts at once and asks no question first. To see its steps before they run, [preview them from a clone](skills/grounded-copy/references/setup.md#install-from-a-clone).
 
 **macOS, Linux, WSL, or Git Bash:**
 
@@ -78,32 +97,36 @@ curl -fsSL https://raw.githubusercontent.com/HiroHyun/grounded-copy/main/install
 irm https://raw.githubusercontent.com/HiroHyun/grounded-copy/main/install.ps1 | iex
 ```
 
-<details>
-<summary><strong>To install for one agent</strong></summary>
+### Install for one agent
 
-<br>
+The hooks in Claude Code, Codex, Antigravity, and Gemini CLI need Python 3. Without it they do nothing and show no error.
+
+Where a row says "from a clone", run this first:
+
+```bash
+git clone https://github.com/HiroHyun/grounded-copy
+cd grounded-copy
+```
 
 | Install for | Commands |
 |---|---|
 | Claude Code | `claude plugin marketplace add HiroHyun/grounded-copy`<br>`claude plugin install grounded-copy@hirohyun-plugins -s user` |
 | Codex | `codex plugin marketplace add HiroHyun/grounded-copy`<br>`codex plugin add grounded-copy@hirohyun-plugins` |
 | Antigravity | From a clone: `agy plugin install ./dist/antigravity/grounded-copy` (or copy the folder into `~/.gemini/config/plugins/grounded-copy`) |
-| Gemini CLI | From a clone: `gemini extensions install --path ./dist/gemini/grounded-copy` |
-| DeepSeek Harness (dsh) | `dsh plugin --profile <profile> add github:HiroHyun/grounded-copy` |
-| Agents supported by the Skills CLI | `npx skills add HiroHyun/grounded-copy --skill grounded-copy --yes` |
+| Gemini CLI | From a clone: `gemini extensions install ./dist/gemini/grounded-copy` |
+| DeepSeek Harness (dsh) in a terminal | `dsh plugin --profile <profile> add github:HiroHyun/grounded-copy` |
+| Agents supported by the Skills CLI | `npx skills add HiroHyun/grounded-copy --skill grounded-copy -g --yes` |
 
-The dsh desktop app installs the npm package [`dsh-grounded-copy`](https://www.npmjs.com/package/dsh-grounded-copy). The dsh command above installs the release on GitHub into any profile, `desktop` included.
-
-</details>
+For `<profile>`, use the profile you start dsh with, such as `web`, then restart dsh. In the dsh desktop app, open Plugins, choose Add plugin, and enter the npm package [`dsh-grounded-copy`](https://www.npmjs.com/package/dsh-grounded-copy).
 
 > [!TIP]
-> The plugins apply the rules in every chat, check the files the agent saves, and save your writing mode. A skill on its own loads when the agent judges it relevant.
+> The plugins apply the rules in every chat and save your writing mode. A skill on its own loads when the agent judges it relevant.
 >
 > See [setup](skills/grounded-copy/references/setup.md) for installation checks, updates, Windows help, and removal.
 
 ## Choose a writing mode
 
-Your choice stays saved after a restart.
+Your choice stays saved after a restart. The commands and messages call a mode a profile.
 
 | Mode | Use it for |
 |---|---|
@@ -157,17 +180,19 @@ Ask the agent to run `grounded-profile` with `chat`, `copy`, `off`, or `status`.
 </p>
 
 - The plugin loads the rules when a session starts, so the agent's first draft follows them.
-- When the agent saves a file, the plugin checks what the save added, and the agent rewrites each flagged sentence.
-- A sentence you typed yourself stays as you wrote it.
+- When the agent saves a `.md`, `.txt`, or locale file, the plugin checks what the save added, and the agent rewrites the flagged sentences it composed. dsh has no such check.
+- A sentence you typed yourself stays as you wrote it. Exact quotes and wording you asked for stay too, and the agent tells you which it kept.
 
 ## Before and after
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/a9e9f988-ee3f-4f21-a561-fcb9e88a5a18">
-    <img src="https://github.com/user-attachments/assets/21407bae-a4d9-4716-8736-f3b1546b3ab2" alt="One question from the run, “When do children become aware of time?”, asked by user 2221 on Parenting Stack Exchange (https://parenting.stackexchange.com/q/20350, CC BY-SA 3.0): in an excerpt from a 227-word answer without the plugin, the agent writes “These are broad ranges, not deadlines.”, and the checker flags “not deadlines”; in an excerpt from a 209-word answer with Grounded Copy, it writes “These are broad ranges. Research finds that performance depends on the language a child speaks and how the question is asked.”; the sentences around each excerpt show in a lighter colour; and this happened on 151 of the 300 questions, where only the answer without the plugin held such a phrase, while the reverse happened on 2." width="880">
+    <img src="https://github.com/user-attachments/assets/21407bae-a4d9-4716-8736-f3b1546b3ab2" alt="Two answers to one question: without the plugin the agent writes “These are broad ranges, not deadlines.”, and with Grounded Copy it writes “These are broad ranges.”" width="880">
   </picture>
 </p>
+
+The question is ["When do children become aware of time?"](https://parenting.stackexchange.com/q/20350) by user 2221 on Parenting Stack Exchange, CC BY-SA 3.0. On 151 of the 300 questions, only the answer without the plugin held a targeted phrase. On 2, only the answer with it did.
 
 The [pattern guide](skills/grounded-copy/references/patterns.md) has more examples.
 

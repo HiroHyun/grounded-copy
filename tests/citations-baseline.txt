@@ -1,10 +1,12 @@
 README.md	comma-not-appositive	, not
 README.md	no-longer	no longer
+README.md	not-x-its-y	The file isn't missing, it's
 README.md	not-x-its-y	The printer isn't broken, it needs
 README.md	not-x-its-y	so "The file isn't missing, it's
 README.md	rather-than	rather than
 README.zh.md	comma-not-appositive	, not
 README.zh.md	rather-than	rather than
+README.zh.md	zh-not-x-but-y	不是丢了，而是
 README.zh.md	zh-not-x-but-y	不是丢了，而是
 README.zh.md	zh-not-x-but-y	不是丢了，而是
 README.zh.md	zh-not-x-but-y	不是免费帮忙，是
