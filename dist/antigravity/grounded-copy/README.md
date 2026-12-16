@@ -1,6 +1,6 @@
 # grounded-copy for Antigravity
 
-Help AI say clearly and get to the point.
+Your agent cuts the half of a sentence that sets the fact against something nobody said.
 
 This plugin gives Antigravity the grounded-copy writing rules at session start, a short reminder on each prompt, a check on prose files before the agent saves them, and the `grounded-profile` skill to switch writing modes.
 

@@ -1,6 +1,6 @@
 # grounded-copy for dsh
 
-Help AI say clearly and get to the point.
+Your agent cuts the half of a sentence that sets the fact against something nobody said.
 
 This package gives DeepSeek Harness (dsh) the grounded-copy writing rules for every reply, the grounded-copy skill, and a `/grounded` command for the writing mode.
 

@@ -67,7 +67,7 @@ class CodexAdapterTests(unittest.TestCase):
         listing = manifest["interface"]
         self.assertEqual(listing["displayName"], "Grounded Copy")
         self.assertEqual(listing["shortDescription"],
-                         "Help AI say clearly and get to the point.")
+                         "Your agent cuts the half of a sentence that sets the fact against something nobody said.")
         self.assertEqual(listing["developerName"], manifest["author"]["name"])
         self.assertEqual(listing["websiteURL"], manifest["homepage"])
         self.assertEqual(listing["category"], "Productivity")

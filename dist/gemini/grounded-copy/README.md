@@ -1,6 +1,6 @@
 # grounded-copy for Gemini CLI
 
-Help AI say clearly and get to the point.
+Your agent cuts the half of a sentence that sets the fact against something nobody said.
 
 This extension gives Gemini CLI the grounded-copy writing rules at session start, a short reminder before each prompt, a check on prose files after the agent saves them, and the `/grounded` command to switch writing modes.
 

@@ -168,7 +168,7 @@ export function apply(ctx) {
 
 MANIFEST = {
     "name": PACKAGE_NAME, "version": codex.VERSION,
-    "description": "Help AI say clearly and get to the point.",
+    "description": "Your agent cuts the half of a sentence that sets the fact against something nobody said.",
     "type": "module",
     "author": {"name": "HiroHyun", "url": "https://github.com/HiroHyun"},
     "homepage": "https://github.com/HiroHyun/grounded-copy",
@@ -200,7 +200,7 @@ PATCH = """- insert:
 
 README = """# grounded-copy for dsh
 
-Help AI say clearly and get to the point.
+Your agent cuts the half of a sentence that sets the fact against something nobody said.
 
 This package gives DeepSeek Harness (dsh) the grounded-copy writing rules for every reply, the grounded-copy skill, and a `/grounded` command for the writing mode.
 

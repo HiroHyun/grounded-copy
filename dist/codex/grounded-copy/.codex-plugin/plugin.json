@@ -1,7 +1,7 @@
 {
   "name": "grounded-copy",
   "version": "1.0.0",
-  "description": "Help AI say clearly and get to the point.",
+  "description": "Your agent cuts the half of a sentence that sets the fact against something nobody said.",
   "author": {
     "name": "HiroHyun",
     "url": "https://github.com/HiroHyun"
@@ -19,7 +19,7 @@
   "hooks": "./hooks/hooks.json",
   "interface": {
     "displayName": "Grounded Copy",
-    "shortDescription": "Help AI say clearly and get to the point.",
+    "shortDescription": "Your agent cuts the half of a sentence that sets the fact against something nobody said.",
     "longDescription": "Grounded Copy makes the agent get to the point in chat replies and documents, with a separate mode for product pages and marketing copy.",
     "developerName": "HiroHyun",
     "category": "Productivity",

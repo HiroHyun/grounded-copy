@@ -4,12 +4,12 @@
     "name": "HiroHyun",
     "url": "https://github.com/HiroHyun"
   },
-  "description": "Help AI say clearly and get to the point.",
+  "description": "Your agent cuts the half of a sentence that sets the fact against something nobody said.",
   "plugins": [
     {
       "name": "grounded-copy",
       "source": "./",
-      "description": "Help AI say clearly and get to the point.",
+      "description": "Your agent cuts the half of a sentence that sets the fact against something nobody said.",
       "version": "1.0.0",
       "author": {
         "name": "HiroHyun",
