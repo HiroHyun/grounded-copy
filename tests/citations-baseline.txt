@@ -8,12 +8,17 @@ README.zh.md	rather-than	rather than
 README.zh.md	zh-not-x-but-y	不是丢了，而是
 README.zh.md	zh-not-x-but-y	不是丢了，而是
 README.zh.md	zh-not-x-but-y	不是免费帮忙，是
+skills/grounded-copy/SKILL.md	gone-are-the-days	Gone are the days
 skills/grounded-copy/SKILL.md	instead-of	instead of
+skills/grounded-copy/SKILL.md	no-longer	no longer
 skills/grounded-copy/SKILL.md	no-longer	no longer
 skills/grounded-copy/SKILL.md	not-just	not just
 skills/grounded-copy/SKILL.md	not-x-its-y	The file isn't missing, it's
 skills/grounded-copy/SKILL.md	rather-than	rather than
 skills/grounded-copy/SKILL.md	rather-than	rather than
+skills/grounded-copy/SKILL.md	unlike-others	Unlike traditional
+skills/grounded-copy/SKILL.md	where-x-meets-y	Where quality meets affordability
+skills/grounded-copy/SKILL.md	without-gerund	without turning
 skills/grounded-copy/references/patterns.md	as-opposed-to	as opposed to
 skills/grounded-copy/references/patterns.md	beyond-just	beyond just
 skills/grounded-copy/references/patterns.md	comma-not-appositive	, not
@@ -54,9 +59,13 @@ skills/grounded-copy/references/patterns.md	hype-word	elevate
 skills/grounded-copy/references/patterns.md	hype-word	empower
 skills/grounded-copy/references/patterns.md	hype-word	frictionless
 skills/grounded-copy/references/patterns.md	hype-word	game-changing
+skills/grounded-copy/references/patterns.md	hype-word	groundbreaking
 skills/grounded-copy/references/patterns.md	hype-word	hassle-free
+skills/grounded-copy/references/patterns.md	hype-word	holistic
+skills/grounded-copy/references/patterns.md	hype-word	innovative
 skills/grounded-copy/references/patterns.md	hype-word	next-level
 skills/grounded-copy/references/patterns.md	hype-word	one-stop shop
+skills/grounded-copy/references/patterns.md	hype-word	passionate
 skills/grounded-copy/references/patterns.md	hype-word	revolutionary
 skills/grounded-copy/references/patterns.md	hype-word	revolutionize
 skills/grounded-copy/references/patterns.md	hype-word	seamless
@@ -84,6 +93,7 @@ skills/grounded-copy/references/patterns.md	inflated-copula	testament to
 skills/grounded-copy/references/patterns.md	instead-of	instead of
 skills/grounded-copy/references/patterns.md	instead-of	instead of
 skills/grounded-copy/references/patterns.md	instead-of	instead of
+skills/grounded-copy/references/patterns.md	instead-of	instead of
 skills/grounded-copy/references/patterns.md	isnt-about	isn't about
 skills/grounded-copy/references/patterns.md	its-about	it's about Y", "—not
 skills/grounded-copy/references/patterns.md	less-a-x-than	less a vacation than
@@ -94,6 +104,7 @@ skills/grounded-copy/references/patterns.md	more-than-just	more than just
 skills/grounded-copy/references/patterns.md	negated-copula-dash	isn't hard — it
 skills/grounded-copy/references/patterns.md	negated-copula-dash	wasn't X — it
 skills/grounded-copy/references/patterns.md	never-again	never again
+skills/grounded-copy/references/patterns.md	no-longer	no longer
 skills/grounded-copy/references/patterns.md	no-longer	no longer
 skills/grounded-copy/references/patterns.md	no-longer	no longer
 skills/grounded-copy/references/patterns.md	no-more-x	No more waiting
@@ -177,3 +188,4 @@ skills/grounded-copy/references/patterns.md	zh-slogan	重新定义
 skills/grounded-copy/references/patterns.md	zh-slogan	重新定義
 skills/grounded-copy/references/patterns.md	zh-slogan	顛覆
 skills/grounded-copy/references/patterns.md	zh-slogan	颠覆
+skills/grounded-copy/references/setup.md	not-x-its-y	Save "The file isn't missing, it's

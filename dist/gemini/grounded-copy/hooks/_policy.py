@@ -10,7 +10,7 @@ under `### Profile lifecycle`:
   preference
 
 Every one of them is assembled from SKILL.md at runtime, so a rule edit lands
-without a code change. The workflow, the integrity rules, and the three excluded
+without a code change. The workflow, the integrity rules, and the two excluded
 closures load with the skill itself when a copy task calls for them, and so do
 the trigger catalogs and rewrite tables in skills/grounded-copy/references/patterns.md.
 
@@ -49,7 +49,7 @@ COPY_LABELS = (
     '- **"The linter passed, so it\'s fine."**',
 )
 
-COPY_LEAD = "The copy profile adds these closures from the skill:"
+COPY_LEAD = "Two more checks for product text:"
 
 SESSION_HEADER = "GROUNDED PROSE ACTIVE — profile: {profile}"
 
@@ -58,7 +58,7 @@ SESSION_HEADER = "GROUNDED PROSE ACTIVE — profile: {profile}"
 # discover another.
 CLAUDE_SWITCH = "/grounded-copy:grounded chat|copy|off"
 
-SWITCH_LINE = "Profile: {profile}. Switch: `{switch}`."
+SWITCH_LINE = "Profile: {profile}. Only the user switches it, with `{switch}`."
 
 # The reminder keeps the operation, what stays, and user precedence in reach
 # each turn. The session rules carry the rest, sourcing included.
@@ -83,16 +83,16 @@ DIRECTIVE_LEAD_OFF = (
 )
 
 DIRECTIVE_LEAD_EMPTY = (
-    "The preference is recorded. SKILL.md was unreadable on this run, so the "
-    "rules for this profile arrive at the next session start."
+    "The mode is saved, but the plugin's rules file, SKILL.md, could not be "
+    "read, so no rules are loaded. Tell the user to reinstall the plugin."
 )
 
-# Extraction sizes measured 2026-12-09 against SKILL.md, including fact selection
+# Extraction sizes measured 2026-12-16 against SKILL.md, including fact selection
 # and paragraph review across languages. These count the rules body alone; the session
-# policy adds the header and switch line, 106 bytes. The setup guide publishes the same figures under
+# policy adds the header and switch line, 130 bytes. The setup guide publishes the same figures under
 # "Profile lifecycle", and `grounded_activate.py --self-test` reports the current ones.
-BASELINE_BYTES = 3091
-COPY_BASELINE_BYTES = 5084
+BASELINE_BYTES = 3196
+COPY_BASELINE_BYTES = 5327
 TURN_BASELINE_BYTES = 162
 
 # (floor, ceiling) per payload. The ceiling bounds growth against the figure the

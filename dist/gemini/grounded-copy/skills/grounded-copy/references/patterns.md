@@ -2,11 +2,11 @@
 
 Use this guide when the checker reports a phrase or when a draft feels vague.
 
-The examples are invented, and each Draft holds wording the checker reports. Use facts from your own source when you rewrite.
+The examples are invented, except the sleep advice under [Unnamed sources](#unnamed-sources). The checker reports each Draft, with two exceptions: it reports the [marketing](#marketing-copy) drafts only in `copy` mode, and it passes the paragraph examples, in English and in Chinese, which take a reader to judge. Use facts from your own source when you rewrite.
 
 ## Everyday examples
 
-Each rewrite is its draft with the contrast half removed.
+Most rewrites drop the contrast half of the draft. In the museum and fee examples a fact sits behind the denial, so the rewrite states that fact.
 
 | Draft | Rewrite |
 |---|---|
@@ -22,7 +22,7 @@ Each rewrite is its draft with the contrast half removed.
 | "You don't need a gym, you need a routine." | "You need a routine." |
 | "文件不是丢了，而是空的。" | "文件是空的。" |
 
-Keep the second half when the reader raised it. If someone asked about butter, "Use olive oil; butter burns at this heat." answers them.
+When the reader raised the alternative, answer it in its own sentence. If someone asked about butter, write "Use olive oil. Butter burns at this heat."
 
 ## Placed against an alternative
 
@@ -41,7 +41,7 @@ Triggers: phrases that downplay the subject ("not just/only/merely/simply", "doe
 | "Text your landlord rather than waiting for a call." | "Text your landlord." |
 | "Walk to the station instead of taking the bus." | "Walk to the station." |
 
-An ordinary substitution, exclusion, or status line reports too. Say what to do or what is true now.
+The checker also flags ordinary uses, such as a substitution ("Use oat milk instead of cream.") or a status line ("The old server is no longer running."). Say what to do or what is true now: "Use oat milk." and "The old server is off."
 
 ## Reversal reveals
 
@@ -63,12 +63,12 @@ A slogan opens the same way: "No X, just Y".
 
 ## Suspended lists
 
-A list between paired dashes separates the subject from its verb. Remove the list, or keep one example in the sentence. When every item affects the reader's next step, put the items in a list below the sentence. Parentheses or a colon leave the same interruption.
+A list between paired dashes separates the subject from its verb. Remove the list, or keep one example in the sentence. When every item affects the reader's next step, put the items in a list below the sentence. Parentheses or a colon leave the same interruption, and the checker catches only lists between dashes, so look for the other two yourself.
 
 | Draft | Rewrite |
 |---|---|
 | "Copy that has to carry one — a legal disclaimer, regulatory text, a translation of supplied source — is written with the profile off." | "Use the profile off for required wording, such as a legal disclaimer." |
-| "Pointed at text that carries a contrast of its own — a translation, a quoted passage, a legal clause, a billing statement — the model can delete that contrast." | "The agent can remove a comparison when translating supplied text." |
+| "Pointed at text that carries a contrast of its own — a translation, a quoted passage, a legal clause, a billing statement — the model can delete that contrast." | "The agent may wrongly delete a comparison when it translates supplied text." |
 | "Acme covers every channel — email, live chat, phone, and the help centre — with one queue." | "Acme brings customer requests into one queue." |
 
 ## Unnamed sources
@@ -79,12 +79,12 @@ Triggers: "experts say", "critics say", "studies show", "research suggests", "st
 
 | Draft | Rewrite |
 |---|---|
-| "Research shows young children need plenty of sleep." | "The American Academy of Sleep Medicine recommends 10 to 13 hours of sleep a day, naps included, for children aged 3 to 5." |
+| "Research shows young children need plenty of sleep." | "The American Academy of Sleep Medicine's [2016 consensus statement](https://doi.org/10.5664/jcsm.5866) recommends 10 to 13 hours of sleep a day, naps included, for children aged 3 to 5." |
 | "Experts agree Acme leads the market." | "The 2025 market report by [source] gives Acme a 34% share of [segment]." |
 | "Studies show users prefer simple forms." | "In Acme's May 2026 survey of 1,200 users, 78% completed the three-field form." |
-| "Experts say you should stretch after a run." | "I stretch after a run, and my calves are less stiff the next day." |
+| "Experts say you should stretch after a run." | "I have no source for this: a stretch after a run may ease stiffness." |
 
-When no source is at hand, say the claim is yours and give your reason.
+With no source at hand, say so or cut the claim. Never invent an experience to support it.
 
 ## Paragraph review
 
@@ -130,28 +130,32 @@ Stop when the reader has what they came for. A closing paragraph that restates t
 
 Match the reader and the task: plain speech for an everyday explanation, formal wording for an application or a report. Keep the meaning when you smooth a shift. Archaic words and business jargon slow a reader too.
 
-| Context | Draft | Rewrite |
-|---|---|---|
-| A user-facing update about a fix for interrupted uploads. | "The fix changes chunk IDs, checksum records, and retry queues so interrupted uploads can resume." | "Interrupted uploads can now resume." |
-| Introduce a task board's purpose to a new teammate. | "The board shows owners, dates, priorities, and next steps. Teammates can see who owns each task and what happens next." | "The board shows who owns each task and what happens next." |
-| Explain how a team reviews blocked tasks. | "We read the status. We read the owner. We read the due date. We read the blocker note. We then ask the owner what is needed to unblock the task." | "We review blocked tasks and ask each owner what is needed to continue." |
-| An editing note on two abstracts that both lack the experimental conditions. | "As for the second abstract, the situation is the same: it also lacks the experimental conditions." | "The second abstract also lacks the experimental conditions." |
-| A project plan for a system that collects and displays device status. | "While the system runs, it will continuously collect device status and continuously display device status." | "While the system runs, it collects and displays device status." |
-| A bug report; no test covers the upload path, where the bug sits. | "All tests pass. The bug is still there." | "All tests pass because none of them covers the upload path, where the bug sits." |
-| A release note; the team grew this quarter, and nothing ties its size to page speed. | "The team doubled. Pages load faster." | "Pages load in 1.2 seconds, down from 2 seconds." |
-| An answer about backups for a production database. | "Regular backups are crucial for any production database." | "With a nightly backup, a disk failure costs you at most one day of data." |
-| A design note on a deploy pipeline. | "The config file is the backbone of the deploy pipeline." | "Every deploy step reads its target hosts from the config file." |
-| A chat reply after the agent removed files during a cleanup. | "The old build folders were deleted." | "I deleted the old build folders." |
-| A project update; the writer moved the launch because the payment tests failed. | "The launch got pushed to May." | "I moved the launch to May because the payment tests failed." |
-| A chat reply whose third tip for a slow laptop is its last one. | "Restart once a week. In short, a little regular care keeps your laptop running like new." | "Restart once a week." |
-| The last paragraph of a database migration guide. | "With these steps in place, your team is ready for whatever the future of your data brings." | "If a step fails, run `migrate --undo` and attach its log to an issue." |
-| A formal report on an alarm log search that helps staff trace faults. | "The system offers an alarm log search, so when stuff breaks you can dig around." | "The system offers an alarm log search so staff can trace faults." |
+### Paragraph examples
+
+Each rewrite uses only facts from its draft or its context.
+
+| Habit | Context | Draft | Rewrite |
+|---|---|---|---|
+| Dense lists | A user-facing update about a fix for interrupted uploads. | "The fix changes chunk IDs, checksum records, and retry queues so interrupted uploads can resume." | "Interrupted uploads can now resume." |
+| Dense lists | Introduce a task board's purpose to a new teammate. | "The board shows owners, dates, priorities, and next steps. Teammates can see who owns each task and what happens next." | "The board shows who owns each task and what happens next." |
+| Repeated frames | Explain how a team reviews blocked tasks. | "We read the status. We read the owner. We read the due date. We read the blocker note. We then ask the owner what is needed to unblock the task." | "We review blocked tasks and ask each owner what is needed to continue." |
+| Lead-ins | An editing note on two abstracts that both lack the experimental conditions. | "As for the second abstract, the situation is the same: it also lacks the experimental conditions." | "The second abstract also lacks the experimental conditions." |
+| Close repetition | A project plan for a system that collects and displays device status. | "While the system runs, it will continuously collect device status and continuously display device status." | "While the system runs, it collects and displays device status." |
+| Unstated links | A bug report; no test covers the upload path, where the bug sits. | "All tests pass. The bug is still there." | "All tests pass because none of them covers the upload path, where the bug sits." |
+| Unstated links | A release note; load time fell from 2 seconds to 1.2, and nothing ties it to the team's growth. | "The team doubled. Pages load faster." | "Pages load in 1.2 seconds, down from 2 seconds." |
+| Importance words | An answer about a production database; a backup can run every night. | "Regular backups are crucial for any production database." | "With a nightly backup, a disk failure costs you at most one day of data." |
+| Importance words | A design note on a deploy pipeline; every step reads its target hosts from the config file. | "The config file is the backbone of the deploy pipeline." | "Every deploy step reads its target hosts from the config file." |
+| Who acted | A chat reply after the agent removed files during a cleanup. | "The old build folders were deleted." | "I deleted the old build folders." |
+| Who acted | A project update; the writer moved the launch because the payment tests failed. | "The launch got pushed to May." | "I moved the launch to May because the payment tests failed." |
+| Endings | A chat reply whose third tip for a slow laptop is its last one. | "Restart once a week. In short, a little regular care keeps your laptop running like new." | "Restart once a week." |
+| Endings | The last paragraph of a database migration guide; `migrate --undo` reverses a failed step, and the team takes reports as issues. | "With these steps in place, your team is ready for whatever the future of your data brings." | "If a step fails, run `migrate --undo` and attach its log to an issue." |
+| Register | A formal report on an alarm log search that helps staff trace faults. | "The system offers an alarm log search, so when stuff breaks you can dig around." | "The system offers an alarm log search so staff can trace faults." |
 
 Use the task to decide what belongs. Explicit requests for a complete inventory still require complete coverage.
 
 ## Marketing copy
 
-These sections cover product pages and promotional text. The checker reports their phrases in `copy` mode.
+These sections cover product pages and promotional text. The checker reports their phrases in `copy` mode. The figures in the rewrites stand for facts from the writer's own source. A writer without one cuts the claim or asks for the fact.
 
 ### Slogans
 
@@ -243,10 +247,13 @@ Replace broad praise with the feature or fact it refers to. Review synonyms by m
 
 Common examples: unleash, unlock, unparalleled, unwavering,
 unmatched, unprecedented, unsung, unrivaled, elevate, seamless, empower,
-revolutionize, game-changing, delve, supercharge, turbocharge, next-level,
-cutting-edge, state-of-the-art, best-in-class, world-class, transformative,
-effortless, one-stop shop, synergy; figurative "landscape" and "journey";
-and "harness", "next-gen", "revolutionary".
+revolutionize, revolutionary, groundbreaking, game-changing, delve,
+supercharge, turbocharge, next-level, cutting-edge, state-of-the-art,
+best-in-class, world-class, transformative, effortless, one-stop shop,
+synergy, innovative, holistic, passionate.
+
+The checker passes "harness", "next-gen", and figurative "landscape" and
+"journey", so look for those yourself.
 
 | Draft | Rewrite |
 |---|---|
@@ -267,7 +274,7 @@ Triggers: 不仅仅是 / 不只是 / 不仅是 / 不止是 / 不再是 / 不僅�
 
 In `copy` mode the checker also reports 告别… / 重新定义 / 颠覆 / 告別 / 重新定義 / 顛覆.
 
-When translating a draft written under these rules, keep its facts and use natural sentences in the target language. For a faithful translation of supplied text, preserve its intended comparisons and use the profile off as needed.
+When translating a draft written under these rules, keep its facts and use natural sentences in the target language. Translate supplied text faithfully, comparisons included, as User precedence in the writing rules says.
 
 Some listed phrases have ordinary uses and still report. Read the sentence in context before changing it.
 
@@ -330,16 +337,16 @@ Some listed phrases have ordinary uses and still report. Read the sentence in co
 
 以下情境为新编示例。改写只选用与用途相关的事实。
 
-| 情境 | Draft | Rewrite |
-|---|---|---|
-| 面向普通用户的更新说明：修复了上传中断后重复提交的问题，实现涉及分片编号、校验记录和重试队列。 | “这次更新修改了分片编号、校验记录、重试队列，解决了上传中断后重复提交的问题。” | “修复了上传中断后重复提交的问题。” |
-| 学习提醒：报名本周五截止；学员应按自己的时间选择课程。 | “真正需要留意的是本周五的报名截止时间。真正需要考虑的是自己的时间能否配合课程。” | “报名本周五截止，选课时请确认上课时间是否合适。” |
-| 缺陷报告：没有一项测试覆盖上传路径，缺陷正出在这条路径上。 | “测试全部通过。缺陷还在。” | “测试全部通过，因为没有一项测试覆盖出错的上传路径。” |
-| 回答生产数据库的备份问题。 | “定期备份对生产数据库至关重要。” | “每晚备份一次，磁盘故障时最多丢失一天的数据。” |
-| 聊天回复：智能体在清理时删除了几个文件夹。 | “旧的构建文件夹已被删除。” | “我删除了旧的构建文件夹。” |
-| 聊天回复：已列出加快旧电脑的三条办法，第三条是最后一条。 | “每周重启一次。总之，只要用心维护，你的电脑也能焕然一新。” | “每周重启一次。” |
-| 编辑记录：两篇摘要都缺少实验条件。 | “对于第二篇摘要，情况也是这样的：它同样缺少实验条件。” | “第二篇摘要也缺少实验条件。” |
-| 项目计划：系统运行期间，设备状态的采集和显示均持续进行。 | “系统运行期间，将持续采集设备状态，并持续显示设备状态。” | “系统运行期间，将持续采集并显示设备状态。” |
-| 正式报告：系统提供告警记录查询，方便人员追溯故障。 | “系统提供告警记录查询，出了岔子就翻一翻。” | “系统提供告警记录查询，便于工作人员追溯故障。” |
+| 问题 | 情境 | Draft | Rewrite |
+|---|---|---|---|
+| 密集列举 | 面向普通用户的更新说明：修复了上传中断后重复提交的问题，实现涉及分片编号、校验记录和重试队列。 | “这次更新修改了分片编号、校验记录、重试队列，解决了上传中断后重复提交的问题。” | “修复了上传中断后重复提交的问题。” |
+| 模板化句式 | 学习提醒：报名本周五截止；学员应按自己的时间选择课程。 | “真正需要留意的是本周五的报名截止时间。真正需要考虑的是自己的时间能否配合课程。” | “报名本周五截止，选课时请确认上课时间是否合适。” |
+| 隐含关联 | 缺陷报告：没有一项测试覆盖上传路径，缺陷正出在这条路径上。 | “测试全部通过。缺陷还在。” | “测试全部通过，因为没有一项测试覆盖出错的上传路径。” |
+| 重要性措辞 | 回答生产数据库的备份问题；该数据库可以每晚备份一次。 | “定期备份对生产数据库至关重要。” | “每晚备份一次，磁盘故障时最多丢失一天的数据。” |
+| 行为主体 | 聊天回复：智能体在清理时删除了几个文件夹。 | “旧的构建文件夹已被删除。” | “我删除了旧的构建文件夹。” |
+| 结尾 | 聊天回复：已列出加快旧电脑的三条办法，第三条是最后一条。 | “每周重启一次。总之，只要用心维护，你的电脑也能焕然一新。” | “每周重启一次。” |
+| 欧化表达 | 编辑记录：两篇摘要都缺少实验条件。 | “对于第二篇摘要，情况也是这样的：它同样缺少实验条件。” | “第二篇摘要也缺少实验条件。” |
+| 近距离冗余 | 项目计划：系统运行期间，设备状态的采集和显示均持续进行。 | “系统运行期间，将持续采集设备状态，并持续显示设备状态。” | “系统运行期间，将持续采集并显示设备状态。” |
+| 语体一致 | 正式报告：系统提供告警记录查询，方便人员追溯故障。 | “系统提供告警记录查询，出了岔子就翻一翻。” | “系统提供告警记录查询，便于工作人员追溯故障。” |
 
 信息是否出现，由本次任务决定。删减后检查结论是否准确，涉及操作的关键条件须交代。

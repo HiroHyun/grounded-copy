@@ -364,8 +364,8 @@ class CodexAdapterTests(unittest.TestCase):
                         self.assertIn("Select facts for the reader's purpose", result.stdout)
                         self.assertIn("Omit incidental details", result.stdout)
                         self.assertIn("Honor explicit requests for complete coverage", result.stdout)
-                        for concern in ("a list that restates one point", "a sentence frame used again",
-                                        "a lead-in that delays", "repeated close by", "a shift in register"):
+                        for concern in ("a list that restates one point", "a repeated sentence frame",
+                                        "cut a lead-in", "repeated close by", "keep one register"):
                             self.assertIn(concern, result.stdout)
 
     def test_codex_profile_failed_write_preserves_existing_preference(self):

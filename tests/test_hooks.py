@@ -55,7 +55,7 @@ CORE_RULES = (
     "**Governed everywhere else.**",
     "**User precedence.**",
     "Name the source, the figure",
-    "banned. Name the one example",
+    "after a colon. Name the one example",
 )
 
 MARKETING_HEADING = "## Marketing register"
@@ -68,7 +68,6 @@ COPY_LABELS = (
 EXCLUDED_LABELS = (
     '**"The banned string doesn\'t appear."**',
     '**"A synonym isn\'t on the list."**',
-    '**"I\'ll adjust the linter/config."**',
 )
 
 DIRECTIVE_HEADER = "GROUNDED PROSE — governing profile:"
@@ -243,8 +242,8 @@ class SessionPolicyTests(HookCase):
                     self.assertIn("Select facts for the reader's purpose", result.stdout)
                     self.assertIn("Omit incidental details", result.stdout)
                     self.assertIn("Honor explicit requests for complete coverage", result.stdout)
-                    for concern in ("a list that restates one point", "a sentence frame used again",
-                                    "a lead-in that delays", "repeated close by", "a shift in register"):
+                    for concern in ("a list that restates one point", "a repeated sentence frame",
+                                    "cut a lead-in", "repeated close by", "keep one register"):
                         self.assertIn(concern, result.stdout)
 
     def test_both_profiles_carry_every_core_section(self):

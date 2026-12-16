@@ -370,7 +370,7 @@ class HookCommandCase(LauncherCase):
                     )
                     if event == "SessionStart":
                         self.assertMarkers(
-                            result, "GROUNDED PROSE ACTIVE", "Profile: chat. Switch:"
+                            result, "GROUNDED PROSE ACTIVE", "Profile: chat. Only the user"
                         )
                     else:
                         self.assertMarkers(result, "GROUNDED PROSE (chat)")

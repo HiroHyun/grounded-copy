@@ -20,7 +20,7 @@ Follow the same steps for each new rule. Explain whether it matches a list of ph
 
 Write for someone trying to use the tool. Explain the task, give the command, and describe what happens next. Use verified facts. Label invented examples so readers can distinguish them from product claims.
 
-Run the copy checker on changed prose. The README comparison tables and pattern guide quote rejected wording on purpose. Check each finding in those files, then run:
+Run the copy checker on changed prose. The READMEs, the writing rules, the pattern guide, and the setup guide quote rejected wording on purpose. Check each finding in those files, then run:
 
 ```bash
 python3 scripts/check_citations.py
