@@ -1,0 +1,16 @@
+install.py
+  h_ae9fdf24a1fc9a 12,218,224
+tests/test_installer.py
+  h_ae9fdf24a1fc9a 75,84,94,105,121,139,199
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "143fefa87b00e65c56adb501aee612593d55209b",
+  "prompts": {},
+  "humans": {
+    "h_ae9fdf24a1fc9a": {
+      "author": "hirowyh <310033246+hirowyh@users.noreply.github.com>"
+    }
+  }
+}
