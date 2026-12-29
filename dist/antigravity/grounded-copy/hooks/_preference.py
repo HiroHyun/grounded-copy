@@ -4,8 +4,7 @@
 The preference lives at <config-dir>/grounded-copy/profile, config-dir being
 $CLAUDE_CONFIG_DIR when set and ~/.claude otherwise. One fixed path keeps hook
 runs and shell runs on the same file, and keeps the preference somewhere the
-user can cat and edit. skills/grounded-copy/references/setup.md records why
-${CLAUDE_PLUGIN_DATA} stays out of it.
+user can cat and edit, which is why ${CLAUDE_PLUGIN_DATA} stays out of it.
 
 This module is the sole writer of the preference, and the `--set` path of
 grounded_tracker.py is its only caller. resolve_preference() is read-only, and

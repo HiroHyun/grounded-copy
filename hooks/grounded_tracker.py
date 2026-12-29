@@ -10,9 +10,8 @@ Two roles with a boundary between them:
   governing directive for the new profile, so the switch reaches the transcript
   in the same turn the user typed the command.
 
-An earlier build also parsed whole-prompt control instructions here.
-skills/grounded-copy/references/setup.md records the removal and the evidence
-behind it.
+No prompt text switches a profile. A parser that read control words from the
+prompt switched on sentences that only mentioned them.
 
 Usage:
     grounded_tracker.py [--plugin-root DIR]

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Interface tests for the two hook entry points.
 
-One class per domain term, matching `### Profile lifecycle` in
+One class per domain term, matching `## Profile lifecycle` in
 skills/grounded-copy/references/setup.md: the profile preference on disk, the session policy
 SessionStart injects, the turn reminder UserPromptSubmit injects, and the
 governing directive `--set` prints.
@@ -13,7 +13,7 @@ codes, and persisted state, which is the contract the plugin manifest depends
 on.
 
 These are the deterministic criteria. Whether the model then follows the
-injected text is behavioral; `**Enforcement boundary**` in skills/grounded-copy/references/setup.md
+injected text is behavioral; `### Enforcement boundary` in skills/grounded-copy/references/setup.md
 states what Phase 1 does about that.
 """
 
@@ -46,7 +46,7 @@ CORE_HEADINGS = (
 # survives extraction while losing a rule still fails. SKILL.md keeps each
 # paragraph on one long line, so an anchor holds while its words stay together
 # in the source. The anchors pin the third case under `## The one banned move`,
-# `## Scope and precedence` (three bullets), `## Sourcing`, and
+# `## Scope and precedence`, `## Sourcing`, and
 # `## Suspended lists`, in that order. Reword one of those paragraphs and
 # check here first.
 CORE_RULES = (
@@ -301,7 +301,7 @@ class SessionPolicyTests(HookCase):
         """Directive: the register test is copy-side; sourcing is core.
 
         The anchor is the register test rather than a hype word: SKILL.md
-        holds no hype word, and `### Hype vocabulary` in
+        holds no hype word, and **Hype vocabulary** in
         skills/grounded-copy/references/patterns.md enumerates them.
         """
         self.write_preference("chat\n")
@@ -465,8 +465,8 @@ class ReadOnlyHookTests(HookCase):
 
     The first group carried the control words inside other content and each one
     reproduced a live switch against an earlier parser. The second group was
-    the parser's own accepted vocabulary. skills/grounded-copy/references/setup.md records why the
-    natural-language path came out; both groups stay here as the invariant.
+    the parser's own accepted vocabulary. Both groups stay here as the
+    invariant.
     """
 
     INERT = (
@@ -516,8 +516,7 @@ class ReadOnlyHookTests(HookCase):
     def test_a_slash_prompt_reaches_no_parser(self):
         """A `/` prompt resolves as a slash command before the hook fires.
 
-        skills/grounded-copy/references/setup.md records the measurement. commands/grounded.md owns
-        that path through --set.
+        commands/grounded.md owns that path through --set.
         """
         self.write_preference("chat\n")
         self.track("/grounded-copy:grounded copy")

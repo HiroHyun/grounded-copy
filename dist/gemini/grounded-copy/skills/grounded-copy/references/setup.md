@@ -1,33 +1,32 @@
 # Setup
 
-Start with the installation commands in the [English README](https://github.com/HiroHyun/grounded-copy#readme) or [中文说明](https://github.com/HiroHyun/grounded-copy/blob/main/README.zh.md). This guide explains how to check an installation, fix a problem, update, and run the checker in a project.
+Start with the installation commands in the [English README](https://github.com/HiroHyun/grounded-copy#readme) or [中文说明](https://github.com/HiroHyun/grounded-copy/blob/main/README.zh.md). This guide covers what comes after: checking the installation, fixing a problem, updating, and running the checker in a project.
 
 ## Check your installation
 
-In Claude Code, run `/grounded-copy:grounded`. In Codex, run `$grounded-profile status`. In dsh or Gemini CLI, run `/grounded`. In Antigravity, ask the agent to run `grounded-profile` with `status`. The result shows the active profile and where the setting is saved.
+In Claude Code, run `/grounded-copy:grounded`. In Codex, run `$grounded-profile status`. In DeepSeek Harness (dsh) or Gemini CLI, run `/grounded`. In Antigravity, ask the agent to run `grounded-profile` with `status`. The result shows the active profile and where the setting is saved.
 
 Then check that the hooks run:
 
 - **Claude Code, Codex, and Gemini CLI:** ask the agent: Save "The file isn't missing, it's empty." to `test.md`. The host shows a message that grounded-copy kept 1 sentence you wrote.
 - **Antigravity and dsh:** start a new session and ask which grounded-copy profile is active. The agent answers with the saved profile, `chat` by default, since the rules it loaded name it.
 
-The Skills CLI installation includes the writing rules, examples, checker, and sample files. The Claude Code, Codex, Antigravity, and Gemini CLI packages add a saved profile, rules in every session, a reminder with each prompt, and the check on saved files. The dsh package adds the saved profile and puts the rules in the agent's instructions.
+The Skills CLI installs the writing rules, examples, and checker. The Claude Code, Codex, Antigravity, and Gemini CLI plugins add a saved profile, rules in every session, a reminder with each prompt, and the check on saved files. The dsh package adds the saved profile and puts the rules in the agent's instructions.
 
 ## Troubleshooting
 
 ### The plugin is installed, but reminders are missing
 
-Check the active profile first. The `off` profile produces empty hook output. Check that the host has enabled the plugin's hooks and approved them where required. Reload the plugin or start a new session after changing hook files.
-
-The hooks need Python 3, and without it they exit quietly. On macOS and Linux, the launcher tries `python` and then `python3` and uses the first one that is Python 3. On Windows, it runs `python` whatever its version, so make `python` start Python 3. Make the command available to the host.
+1. Check the active profile. With `off`, the hooks stay silent.
+2. Check that the host has enabled the plugin's hooks, and approve them where it asks.
+3. Check Python 3. Without it, the hooks exit and show no error. On Windows they run `python`, so make that command start Python 3. On macOS and Linux they try `python`, then `python3`.
+4. Reload the plugin or start a new session.
 
 ### The checker reports a sentence you need to keep
 
-Type or paste the sentence into the chat as a message, then ask the agent to save the file again. The check on saved files lets a sentence you typed through. For a whole text that needs such wording, use `off`.
+Type or paste the sentence into the chat as a message, then ask the agent to save the file again. The check on saved files lets a sentence you typed through. For a whole text that needs such wording, use `off`. A manual run of the checker still reports it.
 
-The checker matches text patterns, and some phrases also have ordinary factual uses. Read the sentence in context and preserve its meaning. Running the checker manually still reports the same matches.
-
-Rules scan each line, then each paragraph for a phrase that wraps onto the next line. A finding carries the line where the phrase starts. The `dash-pair-list` rule scans paragraphs too and can find a list whose opening and closing dashes are on different lines.
+The checker matches text patterns, so it also reports some ordinary factual uses. A finding carries the line where the phrase starts, and the phrase can wrap onto the next line.
 
 ### Claude Code shows a literal `${CLAUDE_PLUGIN_ROOT}`
 
@@ -94,7 +93,7 @@ The README lists the install command for each agent. These cover the cases it le
 
 ## Chat apps
 
-A chat app with no plugin support, such as the Claude or ChatGPT website, can follow the rules too. Copy sections from [the writing rules](../SKILL.md) into the app's custom instructions or a project's instructions. "The one banned move" carries the main rule on its own. Add "Scope and precedence", "Sourcing", and "Suspended lists" for the full everyday rules, and "Marketing register" for product pages.
+A chat app with no plugin support, such as the Claude or ChatGPT website, can follow the rules too. Copy sections from [the writing rules](../SKILL.md) into the app's custom instructions or a project's instructions. "The one banned move" carries the main rule on its own. Add "Scope and precedence", "Sourcing", "Suspended lists", and "Whole-passage review" for the full everyday rules, and "Marketing register" for product pages.
 
 ## Profile lifecycle
 
@@ -114,23 +113,23 @@ What each profile adds to a session:
 
 | Profile | Bytes at session start | Turn reminder |
 |:---:|:---:|:---:|
-| `chat` (default) | 3,197 | 162 bytes |
-| `copy` | 5,359 | 162 bytes |
+| `chat` (default) | 3,157 | 162 bytes |
+| `copy` | 5,178 | 162 bytes |
 | `off` | 0 | none |
 
 Those counts are the rules themselves. The hook adds 130 more bytes for its header and switch line.
 
-The plugin reads this file at session start and after context compaction. It adds the selected writing rules to the agent's context. Each prompt also gets a short reminder of the profile. In dsh, the rules sit in the agent's instructions, and a new setting applies from the next reply.
+The rules load at session start and again after context compaction, and each prompt gets a short reminder of the profile. When you switch, the command saves the setting and prints the rules that apply from then on. The earlier rules stay visible in the conversation, and the new ones replace them.
 
-A successful switch saves the setting and prints the instructions that apply from that point forward. In dsh, it prints only the status line. Earlier instructions remain visible in the conversation. The new instructions tell the agent which profile to follow now.
+Switch with the profile command during a session. If you edit the setting file by hand, the full rules load at the next session start.
 
-Use the profile command to change modes during a session. A manual edit of the setting file changes the next reminder, but the full rules load at the next session start.
+In dsh, the rules sit in the agent's instructions. The command prints only the status line, and a new setting applies from the next reply.
 
 ### Enforcement boundary
 
-The session hook and the prompt hook give the agent instructions. A third hook runs the [check on saved files](#check-files-as-the-agent-saves-them). A chat reply reaches you with no scan. To check any other file, run `copy_lint.py` on it or add it to your project's CI.
+The rules are instructions to the agent. The only automatic scan is the [check on saved files](#check-files-as-the-agent-saves-them), so a chat reply reaches you unscanned. To check any other file, [run the checker](#check-a-file) or add it to your project's CI.
 
-The `off` profile stops the session rules, the turn reminder, and the check on saved files. You can still run the checker yourself. Your explicit instructions always take priority over the skill.
+The `off` profile stops the rules, the reminder, and the check on saved files. Your explicit instructions always take priority over the skill.
 
 ### Reading and restoring the preference
 
@@ -198,29 +197,36 @@ For product pages and marketing copy, put `--profile copy` in that command.
 
 ### Check files in CI
 
-Add a command for the files your project publishes:
+Run the checker on the files your project publishes, and let the job fail on a nonzero exit code:
 
 ```bash
 python3 .style/grounded-copy/scripts/copy_lint.py README.md content/product.md
 ```
 
-Use your actual file paths. Add `--profile chat` to check everyday writing; with no option the checker runs every rule. Configure the CI job to fail on a nonzero exit code. This makes the same check available for edits from any contributor. A custom host hook can also call the checker, but its file paths and input format depend on the host.
+Add `--profile chat` to check everyday writing. With no option the checker runs every rule.
 
 ## Check files as the agent saves them
 
-The Claude Code, Codex, Antigravity, and Gemini CLI packages check each prose file the agent saves. Claude Code, Codex, and Gemini CLI run the checker after the write or edit finishes; Antigravity checks proposed writes and edits in `PreToolUse` before they reach disk. In every host, the hook checks only the text that save adds, under your saved profile, and returns findings so the agent rewrites the flagged sentences. Text already in the file stays untouched. The `off` profile skips the check.
-
-In Claude Code, the hook also checks the lines a Bash command adds to a prose file, when Claude Code records that command's changes. It records them by default in auto and bypassPermissions mode when it has the agent edit files through Bash. To record them in every mode, add `"bashEditDiffEnabled": true` to your user settings file, `~/.claude/settings.json`. This needs Claude Code 2.1.269 or later, and a repository's settings cannot turn it on.
-
-The hook checks `.md` and `.txt` files and any file under a `locale` or `locales` folder.
+In Claude Code, Codex, Antigravity, and Gemini CLI, the plugin checks each `.md` and `.txt` file the agent saves, and any file under a `locale` or `locales` folder. It uses your saved profile, checks only the text that save adds, and returns findings so the agent rewrites the sentences it composed. Antigravity checks before the file reaches disk, and the others check after. The `off` profile skips the check. In Codex, approve the hook when the app asks for a review.
 
 A sentence you typed in the session passes. The hook reads your messages from the session transcript and keeps a flagged sentence when it equals one of your sentences, a span you put in quotation marks, the text after a colon, or one of your list items. When a save holds only kept sentences, the host shows you a short message and the agent hears nothing. Antigravity shows no message.
 
-In Codex, approve the new hook when the app asks for a review.
+In Claude Code, the hook also checks the lines a Bash command adds to a prose file, when Claude Code records that command's changes. It records them by default in auto and bypassPermissions mode when it has the agent edit files through Bash. To record them in every mode, add `"bashEditDiffEnabled": true` to your user settings file, `~/.claude/settings.json`. This needs Claude Code 2.1.269 or later, and a repository's settings cannot turn it on.
 
-If you added this hook by hand from an earlier version of this guide, remove that entry. The plugin registers the hook now, and a second entry checks each save twice.
+### What the check misses
 
-A skill installed with no plugin has no hooks. To add the check there, put the hook in your Claude Code `settings.json` and point it at a clone of this repository:
+- **Pasted drafts:** a draft you pasted counts as your text.
+- **Claude Code, Bash commands:** the check covers up to five files per command. Files outside a Git repository, files Git ignores, files in submodules, background commands, and PowerShell commands go unchecked. When another program changes a file while the command runs, the hook counts that change as the command's own.
+- **Claude Code, permission prompts:** text you type into a permission prompt or a plan-rejection box doesn't count as typed. Send such a sentence as a normal message.
+- **Codex, shell commands:** a file the agent writes through a shell command goes unchecked.
+- **Codex app, approved plans:** a plan you approved reaches the agent as a message from the app, so its sentences don't count as typed.
+- **All four hosts:** none of them documents how its transcript marks a typed prompt. If a version drops the mark, every finding reports. The hook trusts the transcript file, and the skill's integrity rules forbid an agent from writing to it.
+
+### Add the check to a skill with no plugin
+
+If you have the plugin, skip this section, and remove any entry you added by hand from an earlier version of this guide. A second entry checks each save twice.
+
+**Claude Code.** Put the hook in your `settings.json` and point it at a clone of this repository:
 
 ```json
 {
@@ -240,9 +246,9 @@ A skill installed with no plugin has no hooks. To add the check there, put the h
 }
 ```
 
-On Windows, Claude Code runs hooks in Git Bash when it finds one. Use the `sh` command above there too, with a path such as `C:/path/to/grounded-copy/hooks/run.sh`. On Windows with no Git Bash, hooks run in PowerShell, and the command is `cmd /d /c "C:\path\to\grounded-copy\hooks\run.cmd" grounded_gate.py; exit $LASTEXITCODE`. That `cmd` form fails under Git Bash.
+On Windows with Git Bash, use the same `sh` command with a path such as `C:/path/to/grounded-copy/hooks/run.sh`. With no Git Bash, Claude Code runs hooks in PowerShell, and the command is `cmd /d /c "C:\path\to\grounded-copy\hooks\run.cmd" grounded_gate.py; exit $LASTEXITCODE`. That `cmd` form fails under Git Bash.
 
-On Codex, add the entry to `config.toml`. Point it at the `hooks` folder of the Codex package, which reads the Codex profile:
+**Codex.** Add the entry to `config.toml`, and point it at the `hooks` folder of the Codex package, which reads the Codex profile:
 
 ```toml
 [[hooks.PostToolUse]]
@@ -254,38 +260,30 @@ command = 'sh "/path/to/grounded-copy/dist/codex/grounded-copy/hooks/run.sh" gro
 commandWindows = '''cmd /d /c ' "C:\path\to\grounded-copy\dist\codex\grounded-copy\hooks\run.cmd" grounded_gate.py'; exit $LASTEXITCODE'''
 ```
 
-Codex passes the hook the patch it applied, and the hook checks each file that patch added, updated, or moved.
+Codex runs the Windows command through PowerShell. When you edit it:
 
-Codex runs Windows hooks through PowerShell. The installed plugin reads its root from `$env:PLUGIN_ROOT`. In the manual entry above, single quotes keep path characters literal; write an apostrophe in the path as two apostrophes. Keep the space before the quoted path so `cmd /c` preserves its quotes. `/d` suppresses cmd.exe AutoRun commands.
-
-On Windows, `exit $LASTEXITCODE` preserves the gate's exit code `2` through PowerShell. Codex uses that code to return findings to the agent. A command that omits it exits `1` when the gate reports findings, and Codex records a hook failure.
-
-Limits:
-
-- A draft you pasted counts as your text.
-- In Claude Code, a Bash command is checked only when Claude Code records its changes, on up to five files per command. Files outside a Git repository, files Git ignores, files in submodules, background commands, and PowerShell commands go unchecked.
-- When another program or Bash command changes a file while a Bash command runs, the hook checks that change as the command's own.
-- In Codex, a file the agent writes through a shell command goes unchecked.
-- In Claude Code, text you type into a permission prompt or a plan-rejection box reaches the transcript as a tool result, and the hook leaves tool results out. Send such a sentence as a normal message.
-- In the Codex app, a plan you approved reaches the agent as a message from the app. The hook leaves that message out, so a sentence of the plan earns no pass.
-- The pass relies on the mark each host puts on a typed prompt in its transcript, and none of the four hosts documents that format. A version with no such mark gives no pass, and every finding reports.
-- The hook trusts the transcript file. The skill's integrity rules forbid an agent from writing to it.
+- Keep the space before the quoted path, so `cmd /c` preserves its quotes.
+- Write an apostrophe in the path as two apostrophes.
+- Keep `exit $LASTEXITCODE`. It passes on the code `2` that Codex uses to return findings to the agent. A command that omits it exits `1`, and Codex records a hook failure.
 
 ## Turn off or remove an installation
 
-To pause the writing rules, select the `off` profile. To remove what the installer added to Claude Code, Codex, and the Skills CLI, run this from a repository clone:
+To pause the writing rules, select the `off` profile. To remove an installation, run the command for each place you installed it:
+
+| Installed in | Run |
+|---|---|
+| Claude Code | `claude plugin uninstall grounded-copy@hirohyun-plugins` |
+| Codex | `codex plugin remove grounded-copy@hirohyun-plugins` |
+| Skills CLI | `npx skills remove grounded-copy -g --yes` |
+| Antigravity | `agy plugin uninstall grounded-copy` |
+| Gemini CLI | `gemini extensions uninstall grounded-copy` |
+| dsh | `dsh plugin --profile <profile> remove dsh-grounded-copy`, then restart dsh. In the desktop app, uninstall it on the Plugins page |
+
+From a repository clone, the installer removes the first three in one run, and the `--always-on` block too. The first command previews the steps:
 
 ```bash
 python3 install.py --uninstall --dry-run
 python3 install.py --uninstall
 ```
-
-Review the preview to see which host commands will run. For the other agents, run:
-
-| Installed in | Run |
-|---|---|
-| Antigravity | `agy plugin uninstall grounded-copy` |
-| Gemini CLI | `gemini extensions uninstall grounded-copy` |
-| dsh | `dsh plugin --profile <profile> remove dsh-grounded-copy`, then restart dsh. In the desktop app, uninstall it on the Plugins page |
 
 Versions up to 1.0.0 of the installer added the skill to the folder you ran them in. To remove that copy, run `npx skills remove grounded-copy` in that folder. A skill copied manually into a project can be removed with its instruction-file entry.
