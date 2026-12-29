@@ -1,3 +1,21 @@
+# 1.0.2
+
+## English
+
+- The rules cover chat replies that sound rehearsed. The agent cuts the announced discovery, the empty praise, the closing slogan, and the question that only keeps the chat going. It fits the length and layout to your question.
+- Warmth, humor, real doubt, and the voice you ask for stay.
+- The pattern guide shows these habits with a draft and a rewrite for each, in English and Chinese, and lists lines worth keeping.
+- The writing rules and both guides are shorter, so the agent reads less before it writes, most of all in Chinese.
+- The setup guide gives the commands that remove the plugin from Claude Code and Codex, and the skill from your other agents.
+
+## 简体中文
+
+- 写作规则新增一项：避免套话式的聊天回复。智能体会删去故作发现的开场、空洞的夸奖、结尾的金句，以及只为延续对话的提问，并按你的问题决定篇幅和格式。
+- 关心的话、幽默、真实的疑问和你指定的语气都会保留。
+- 表达示例逐项列出这些习惯，每项附草稿和改写，中英文都有，还列出了值得保留的句子。
+- 写作规则、表达示例和安装说明都更短，智能体动笔前要读的内容更少，写中文时尤其明显。
+- 安装说明写明了从 Claude Code 和 Codex 卸载插件的命令，以及从其他智能体移除技能的命令。
+
 # 1.0.1
 
 ## English
