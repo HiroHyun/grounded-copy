@@ -206,8 +206,6 @@ python3 .style/grounded-copy/scripts/copy_lint.py README.md content/product.md
 
 Use your actual file paths. Add `--profile chat` to check everyday writing; with no option the checker runs every rule. Configure the CI job to fail on a nonzero exit code. This makes the same check available for edits from any contributor. A custom host hook can also call the checker, but its file paths and input format depend on the host.
 
-A finding prints as the file, the line, the matched text, and the rule name in brackets. Version 0.7.0 changed that line, so update a script that reads the earlier form.
-
 ## Check files as the agent saves them
 
 The Claude Code, Codex, Antigravity, and Gemini CLI packages check each prose file the agent saves. Claude Code, Codex, and Gemini CLI run the checker after the write or edit finishes; Antigravity checks proposed writes and edits in `PreToolUse` before they reach disk. In every host, the hook checks only the text that save adds, under your saved profile, and returns findings so the agent rewrites the flagged sentences. Text already in the file stays untouched. The `off` profile skips the check.

@@ -57,18 +57,9 @@ The sample files are in `skills/grounded-copy/tests/`. The Python test suites ar
 
 A release publishes the same version to every host. Run each step from the repository root.
 
-1. Set the new version in all eight manifests:
-   - `package.json`
-   - `.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json`
-   - `.agents/plugins/marketplace.json`
-   - `dist/codex/grounded-copy/.codex-plugin/plugin.json`
-   - `dist/antigravity/grounded-copy/plugin.json`
-   - `dist/gemini/grounded-copy/gemini-extension.json`
-   - `dist/dsh/grounded-copy/package.json`
-
-   `grep -rn '"version"' --include='*.json' .` lists them.
+1. Set the new version in `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, and `.agents/plugins/marketplace.json`. The builders in step 3 copy it into `package.json` and the four packages under `dist/`.
 2. Add the release notes at the top of `RELEASE_NOTES.md`, in English and Simplified Chinese.
-3. Rebuild the packages and run every check from this guide: the four adapter builds with `--check`, `python3 hooks/grounded_activate.py --self-test`, `python3 scripts/check_citations.py`, and `python3 -m unittest discover -s tests -p 'test_*.py'`.
+3. Rebuild the packages. `grep -rn '"version"' --include='*.json' .` then shows the new version in all eight manifests. Run every check from this guide: the four adapter builds with `--check`, `python3 hooks/grounded_activate.py --self-test`, `python3 scripts/check_citations.py`, and `python3 -m unittest discover -s tests -p 'test_*.py'`.
 4. Commit as `Release vX.Y.Z`, push `main`, then tag and push the tag:
 
    ```bash
