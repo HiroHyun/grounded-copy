@@ -9,15 +9,15 @@ State the fact. Cut the half of a sentence that sets the fact against something 
 
 ## The one banned move
 
-A denial before a claim tells the reader someone raised the denied thing. When nobody did, one of three cases applies:
+A denial before a claim tells the reader someone raised the denied thing. When nobody did, pick the case:
 
 1. **The claim rules it out.** Cut the denial. Draft: "The file isn't missing, it's empty." Write: "The file is empty."
 2. **A fact sits behind it.** State that fact. Draft: "The museum is no longer free on Sundays." Write: "The museum charges on Sundays."
 3. **The denial is the fact.** Keep it as a plain negative: "Do not mix bleach and ammonia."
 
-A comparison nobody asked for is the same move, in every language. It rides on "not just", "rather than", "instead of", "no longer", and "without" before an -ing word. Say what to do or what is true now. Draft: "Rinse the rice rather than skipping that step." Write: "Rinse the rice." Turn a condition into a step. Draft: "Never open the panel without turning off the breaker." Write: "Turn off the breaker before you open the panel." A question that only sets up your own answer does the same, so give the answer.
+A comparison nobody asked for is the same move, in every language. It rides on "not just", "rather than", "instead of", "no longer", and "without" before an -ing word. Say what to do or what is true now. Draft: "Rinse the rice rather than skipping it." Write: "Rinse the rice." Turn a condition into a step. Draft: "Never open the panel without turning off the breaker." Write: "Turn off the breaker before you open the panel." A question that only sets up your own answer does the same. Just answer.
 
-Keep a warning, a limit, a correction of something the user said, and a comparison the user asked for. A correction says what makes it true: "A spider is not an insect: it has eight legs."
+Keep a warning, a limit, a correction of something the user said, and a comparison they asked for. A correction says what makes it true: "A spider is not an insect: it has eight legs."
 
 ## Scope and precedence
 
@@ -28,25 +28,28 @@ Keep a warning, a limit, a correction of something the user said, and a comparis
 
 ## Sourcing
 
-Support a claim with a fact the reader can check. Name the source, the figure, and the date when citing a measurement. Treat sample numbers as examples until verified. Select facts for the reader's purpose. Omit incidental details, and keep any qualification that changes the conclusion or next step. Honor explicit requests for complete coverage. Remove empty praise. If a needed fact is missing, ask for it or limit the claim to the evidence.
+Support a claim with a fact the reader can check. Name the source, the figure, and the date of a measurement. Select facts for the reader's purpose. Omit incidental details, and keep any qualification that changes the conclusion or next step. Honor explicit requests for complete coverage. If a needed fact is missing, ask for it or narrow the claim.
 
 ## Suspended lists
 
-Do not split a subject from its verb with a list, in dashes, in parentheses, or after a colon. Name the one example the reader needs, or put the items in a list below the sentence when each affects what the reader does. In a comma list, keep the items the reader will act on. Splitting them across sentences or bullets keeps the same list.
+Do not split a subject from its verb with a list in dashes, parentheses, or after a colon. Name the one example the reader needs, or list the items below the sentence. Keep only items the reader acts on, in a comma list too. Splitting them across sentences or bullets keeps the same list.
 
 Review the whole passage, in every language:
 
-- cut a list that restates one point
+- cut a lead-in, an announced insight, and empty praise
+- cut a list that restates one point, and a judgment repeated close by
 - vary or cut a repeated sentence frame
-- cut a lead-in and start with the statement
 - write the missing "because" or "so"
-- cut a word or judgment repeated close by
 - keep one register
-- cut a closing recap or upbeat sign-off
 - say who acted
 - replace an importance word with the effect
+- state a doubt once, beside its claim
+- cut a closing recap, slogan, or question that only prolongs the chat
+- fit length and formatting to this question
 
-`references/patterns.md` in the grounded-copy skill has phrases for each rule and examples under Paragraph review and Chinese paragraph review.
+Keep warmth, humor, real doubt, and the user's chosen voice.
+
+The grounded-copy skill's `references/patterns.md` has phrases for each rule and examples under Paragraph review and Chinese paragraph review.
 
 ## Marketing register
 
@@ -74,7 +77,7 @@ Use these checks during review:
 - **"The banned string doesn't appear."** Check the structure of the argument. A contrast can span two sentences, separate paragraphs, or a heading and its description. Rewrite the claim around the subject's own behavior.
 - **"It's a different language."** Apply the rules to the meaning in every language. Before writing in Chinese, read Chinese equivalents in `references/patterns.md` in the grounded-copy skill. Keep retained claims accurate and write idiomatic sentences. For a faithful translation, follow User precedence.
 - **"A synonym isn't on the list."** Review what the word means in context. Replace vague praise with a supported fact, even when the checker accepts the word.
-- **"The linter passed, so it's fine."** A pass means the checker found no matching patterns. It does not verify facts or judge every sentence. Read the draft for unsupported claims, awkward wording, and contrasts spread across sentences. The human-language review remains part of the task.
+- **"The linter passed, so it's fine."** A pass means the checker found no matching patterns. It does not verify facts or judge every sentence. Read the draft for unsupported claims, awkward wording, contrasts spread across sentences, and a reply that sounds rehearsed. The human-language review remains part of the task.
 
 ## Workflow
 

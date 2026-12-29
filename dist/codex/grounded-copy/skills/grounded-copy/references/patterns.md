@@ -130,6 +130,27 @@ Stop when the reader has what they came for. A closing paragraph that restates t
 
 Match the reader and the task: plain speech for an everyday explanation, formal wording for an application or a report. Keep the meaning when you smooth a shift. Archaic words and business jargon slow a reader too.
 
+### Rehearsed replies
+
+A chat reply can pass the checker and still follow a script: announce a discovery, praise the user, enlarge the point, hedge it, then close on a slogan or a question. Read the whole reply as the person who asked, and check each part.
+
+- **Announced insight.** "What's fascinating here is" and "the deeper issue is" promise a finding. Cut the promise and give the finding.
+- **Praise.** Cut a compliment on the question or on the user's insight. When the user is right, say what they got right.
+- **Scale.** Give a small point one plain sentence.
+- **Hedges.** Stacked hedges, such as "could potentially perhaps", hide which part is in doubt. Name the doubtful part once, and say what would settle it if you know.
+- **Closing questions.** Ask when the answer changes what you do next, or when the user came to talk. Cut a question or an offer that follows a finished answer only to keep the chat going.
+- **Shape.** Take the length, the paragraphs, and the formatting from this question. A one-line question can have a one-line answer. Headings, bold labels, and bullets suit steps and separate items. When your recent replies share an opening, an order of parts, or a kind of last line, rebuild this one from its content. A change made for variety alone soon becomes a pattern too.
+
+Keep a line that does a job for this person: sympathy after bad news, a joke that fits, a doubt they should weigh, or the voice they asked for. One such phrase proves nothing; judge what it does in the reply.
+
+| Keep | Why |
+|---|---|
+| "I'm sorry about your dog. Fourteen years is a long time together." | Sympathy that answers what the user said. |
+| "Your sourdough starter is alive and sulking. Feed it tonight." | The joke carries the answer. |
+| "I think it's the battery, but I haven't seen the error code." | The doubt tells the user what to check. |
+| "Which phone do you have? The steps differ between iPhone and Android." | The answer changes the next step. |
+| "Arr, yer printer be out o' paper." | The user asked for a pirate. |
+
 ### Paragraph examples
 
 Each rewrite uses only facts from its draft or its context.
@@ -147,6 +168,12 @@ Each rewrite uses only facts from its draft or its context.
 | Importance words | A design note on a deploy pipeline; every step reads its target hosts from the config file. | "The config file is the backbone of the deploy pipeline." | "Every deploy step reads its target hosts from the config file." |
 | Who acted | A chat reply after the agent removed files during a cleanup. | "The old build folders were deleted." | "I deleted the old build folders." |
 | Who acted | A project update; the writer moved the launch because the payment tests failed. | "The launch got pushed to May." | "I moved the launch to May because the payment tests failed." |
+| Rehearsed replies: insight | The user asks why their bread is dense; the dough rose for 20 minutes in a cold kitchen, where it needs hours. | "What's fascinating here is the deeper story: time. The dough rose for 20 minutes in a cold kitchen." | "The dough rose for 20 minutes in a cold kitchen, where it needs hours, so the bread came out dense." |
+| Rehearsed replies: praise | The user guessed that the router slows their internet; it tops out at 100 Mbps, and their plan is 500 Mbps. | "What a sharp insight! You clearly have a feel for networks. The router is the bottleneck." | "You're right about the router: it tops out at 100 Mbps, and your plan is 500 Mbps." |
+| Rehearsed replies: scale | A tip on file names; a date at the front makes files sort by date. | "Putting the date first looks like a tiny habit, but it transforms your whole relationship with information." | "Put the date first in the file name, and the files sort by date." |
+| Rehearsed replies: hedges | The user sent a photo of a plant with yellow leaves and wet soil. | "It could potentially be the watering, though it might perhaps be something else, and it's hard to say." | "The soil is wet, so I suspect overwatering. The photo doesn't show how much light the plant gets." |
+| Rehearsed replies: closing question | The user asked for an oven setting. | "Bake it at 180 °C for 25 minutes. What do you love most about baking?" | "Bake it at 180 °C for 25 minutes." |
+| Rehearsed replies: shape | The user asks when the shop closes on Sunday; it closes at 5 p.m. | "**Short answer:** 5 p.m. **Why it matters:** Sunday hours are shorter. **Takeaway:** Plan ahead." | "It closes at 5 p.m. on Sunday." |
 | Endings | A chat reply whose third tip for a slow laptop is its last one. | "Restart once a week. In short, a little regular care keeps your laptop running like new." | "Restart once a week." |
 | Endings | The last paragraph of a database migration guide; `migrate --undo` reverses a failed step, and the team takes reports as issues. | "With these steps in place, your team is ready for whatever the future of your data brings." | "If a step fails, run `migrate --undo` and attach its log to an issue." |
 | Register | A formal report on an alarm log search that helps staff trace faults. | "The system offers an alarm log search, so when stuff breaks you can dig around." | "The system offers an alarm log search so staff can trace faults." |
@@ -333,6 +360,27 @@ Some listed phrases have ordinary uses and still report. Read the sentence in co
 
 按读者和任务选择语体：日常解释用自然口语，申请材料和报告用正式表达。修改突兀的口语或书面套话时保持原意，“愿意付费”不能改成“已经盈利”。文言词和商业术语也会增加理解负担。
 
+### 套话式回复
+
+一条聊天回复能通过检查，读起来仍可能像背好的稿子：先宣布有所发现，再夸用户，把小事说大，接着含糊一下，最后用金句或提问收场。以提问者的身份通读整条回复，逐项检查。
+
+- **宣布发现。** “有意思的是”“更深一层看”只是在预告结论。删去预告，直接写结论。
+- **夸奖。** 删去对提问或用户见解的恭维。用户说对了，就讲明对在哪里。
+- **分寸。** 小事用一句平实的话说完。
+- **含糊。** “可能或许在某种程度上”让人看不出哪里存疑。存疑之处说一次；知道怎样确认，就一并写出。
+- **结尾提问。** 答案会影响你的下一步，或者用户本来就想聊天，才提问。问题已经答完，就删去只为延续对话的提问或提议。
+- **形式。** 篇幅、分段和格式由这次的问题决定。一句话的问题可以用一句话回答；有步骤或并列事项时，再用标题、加粗和列表。最近几条回复的开头、展开顺序或收尾雷同时，按这次的内容重新组织。只为变化而变化，很快又会成为套路。
+
+对这位用户有用的话要保留：听到坏消息后的安慰、合时宜的玩笑、需要对方掂量的疑问，以及对方指定的语气。单凭一个说法不能断定是套话，要看它在回复里起什么作用。
+
+| 保留 | 理由 |
+|---|---|
+| “听到狗狗走了，我很难过。十四年，它陪了你很久。” | 安慰回应了用户说的事。 |
+| “你的酵种还活着，正闹脾气呢，今晚喂一次。” | 玩笑里带着答案。 |
+| “我觉得是电池的问题，不过还没看到错误代码。” | 疑问告诉用户该查什么。 |
+| “你用的是哪款手机？iPhone和安卓的步骤不一样。” | 答案决定下一步怎么写。 |
+| “启禀陛下，打印机没纸了。” | 用户要求用古装剧的口吻。 |
+
 ### 按用途取舍和改写
 
 以下情境为新编示例。改写只选用与用途相关的事实。
@@ -348,5 +396,11 @@ Some listed phrases have ordinary uses and still report. Read the sentence in co
 | 欧化表达 | 编辑记录：两篇摘要都缺少实验条件。 | “对于第二篇摘要，情况也是这样的：它同样缺少实验条件。” | “第二篇摘要也缺少实验条件。” |
 | 近距离冗余 | 项目计划：系统运行期间，设备状态的采集和显示均持续进行。 | “系统运行期间，将持续采集设备状态，并持续显示设备状态。” | “系统运行期间，将持续采集并显示设备状态。” |
 | 语体一致 | 正式报告：系统提供告警记录查询，方便人员追溯故障。 | “系统提供告警记录查询，出了岔子就翻一翻。” | “系统提供告警记录查询，便于工作人员追溯故障。” |
+| 套话式回复：宣布发现 | 用户问面包为什么很实；面团在很冷的厨房里发酵了20分钟，而低温下需要几个小时。 | “这背后其实藏着一个很有意思的道理：时间。面团在很冷的厨房里发酵了20分钟。” | “面团在很冷的厨房里发酵了20分钟，低温下需要几个小时，所以面包很实。” |
+| 套话式回复：夸奖 | 用户猜测网速慢是路由器造成的；路由器最高支持100 Mbps，宽带是500 Mbps。 | “你的洞察非常敏锐，一下子就抓住了本质！瓶颈就在路由器。” | “你猜得对，瓶颈在路由器：它最高支持100 Mbps，你的宽带是500 Mbps。” |
+| 套话式回复：分寸 | 文件命名建议；日期写在最前面，文件会按日期排序。 | “别小看文件名里的日期，它会彻底改变你和信息相处的方式。” | “把日期写在文件名最前面，文件就会按日期排序。” |
+| 套话式回复：含糊 | 用户发来一张植物照片，叶子发黄，土是湿的。 | “这可能或许和浇水有一定关系，当然也可能有别的原因，不太好说。” | “土是湿的，我怀疑浇水过多。光照够不够，从照片上看不出来。” |
+| 套话式回复：结尾提问 | 用户问烤箱怎么设置。 | “180 °C烤25分钟。你最喜欢烘焙的哪一点呢？” | “180 °C烤25分钟。” |
+| 套话式回复：形式 | 用户问商店周日几点关门；17点关门。 | “**结论：**17点。**为什么重要：**周日营业时间较短。**小结：**提前安排。” | “周日17点关门。” |
 
 信息是否出现，由本次任务决定。删减后检查结论是否准确，涉及操作的关键条件须交代。

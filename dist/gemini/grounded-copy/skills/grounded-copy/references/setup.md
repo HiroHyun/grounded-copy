@@ -114,8 +114,8 @@ What each profile adds to a session:
 
 | Profile | Bytes at session start | Turn reminder |
 |:---:|:---:|:---:|
-| `chat` (default) | 3,196 | 162 bytes |
-| `copy` | 5,327 | 162 bytes |
+| `chat` (default) | 3,197 | 162 bytes |
+| `copy` | 5,359 | 162 bytes |
 | `off` | 0 | none |
 
 Those counts are the rules themselves. The hook adds 130 more bytes for its header and switch line.
